@@ -1,6 +1,6 @@
 # Threat model
 
-*Last reviewed: 2026-11-15*
+*Last reviewed: 2026-12-04*
 
 A standard that lets players carry their identity everywhere also lets *harm* travel everywhere. Every proposal in this repository has to name the threats on this page that it affects and say how it handles them ([AGENTS.md](../AGENTS.md), rule 9). This is a living document: add threats as the design grows, in the same pull request that creates them.
 
@@ -34,7 +34,7 @@ When protections conflict, the higher priority wins.
 ### T3. Tracking and profiling
 
 - **What:** games, ad networks or data brokers link a player's activity across games.
-- **Examples:** matching identical identifiers, avatar file hashes, display names or play patterns; the same signed credential shown in two games ([P-0006](../problems/P-0006-privacy-unlinkability.md#threats)); an issuer learning everywhere its credentials are used.
+- **Examples:** matching identical identifiers, avatar file hashes, display names or play patterns; the same signed credential shown in two games ([P-0006](../problems/P-0006-privacy-unlinkability.md#threats)); an issuer learning everywhere its credentials are used; a rare cosmetic item shown in two games ([P-0031](../problems/P-0031-portable-cosmetics.md)).
 - **Mitigations:** per-game identifiers, selective disclosure, and coarse bands instead of exact stats ([P-0006](../problems/P-0006-privacy-unlinkability.md), [P-0013](../problems/P-0013-portable-claims.md)); revocation checks that don't reveal which credential is being checked ([P-0015](../problems/P-0015-issuer-trust-revocation.md)); preferences that stay private by default ([P-0028](../problems/P-0028-portable-preferences.md)).
 - **Residual risk:** behavior can still link players. We can reduce correlation, not eliminate it.
 
@@ -48,7 +48,7 @@ When protections conflict, the higher priority wins.
 ### T5. Malicious or harmful content
 
 - **What:** avatar files or images that exploit file parsers, overwhelm performance, or show illegal, offensive or infringing content.
-- **Examples:** a command-injection flaw in a glTF loader ([CVE-2022-3008](https://nvd.nist.gov/vuln/detail/CVE-2022-3008)); an avatar with millions of triangles in a shared scene; a costume copied from a famous film character.
+- **Examples:** a command-injection flaw in a glTF loader ([CVE-2022-3008](https://nvd.nist.gov/vuln/detail/CVE-2022-3008)); an avatar with millions of triangles in a shared scene; a costume copied from a famous film character; a player-made T-shirt with a hate symbol ([P-0031](../problems/P-0031-portable-cosmetics.md)).
 - **Mitigations:** budgets, validation, no external references, no executable behavior in v0, sandboxed parsing and fallbacks ([P-0010](../problems/P-0010-avatar-budgets-and-file-safety.md)); moderation hooks ([P-0012](../problems/P-0012-moderating-imported-identity.md)); license metadata ([P-0011](../problems/P-0011-rights-licensing-likeness.md)).
 - **Residual risk:** new parser bugs keep appearing, and moderation is never perfect.
 
@@ -62,7 +62,7 @@ When protections conflict, the higher priority wins.
 ### T7. Capture, censorship and shutdown
 
 - **What:** one company, directory or registry, or this project itself, gains control of the network, blocks participants, or disappears and breaks it.
-- **Examples:** a hosted avatar service shutting down ([Ready Player Me, 2026](prior-art.md#ready-player-me)); a single identifier directory going offline; one large member steering the standard.
+- **Examples:** a hosted avatar service shutting down ([Ready Player Me, 2026](prior-art.md#ready-player-me)); a platform closing an avatar app along with the avatar items players had bought ([Xbox, 2025](prior-art.md#xbox-avatar-items)); a single identifier directory going offline; one large member steering the standard.
 - **Mitigations:** file-first design and offline verification ([P-0024](../problems/P-0024-durability-when-services-die.md)); several identifier methods and hosts ([P-0003](../problems/P-0003-player-identifier.md)); no required directory or registry ([P-0027](../problems/P-0027-discovery.md), [P-0029](../problems/P-0029-world-addressing-and-links.md)); neutral governance ([P-0001](../problems/P-0001-neutral-governance-and-ip.md)).
 - **Residual risk:** convenience keeps pulling toward centralization.
 

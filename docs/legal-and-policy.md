@@ -1,6 +1,6 @@
 # Legal and policy landscape
 
-*Last reviewed: 2026-11-24.*
+*Last reviewed: 2026-12-04.*
 
 > **Not legal advice.** This page maps the issues a portable player identity runs into, so contributors know which questions to ask. Laws differ by country and change often. Anyone building a product on this work should get qualified legal advice.
 
@@ -16,8 +16,9 @@ Game terms of service usually give players a **license** to use in-game items an
 - **Rights can be layered and surprising.** Tattoo artists have sued over tattoos reproduced on athletes in games, with mixed results ([Sports Illustrated](https://www.si.com/nba/2020/04/06/nba-2k-ruling-tattoo-artists); [U.S. Copyright Office summary](https://www.copyright.gov/fair-use/summaries/Alexander-v-Take-Two-Interactive-Software-Inc-No-18-CV-966-S-D-Ill-Sept-25-2024.pdf)).
 - **User uploads can infringe.** A player might upload an avatar based on a famous character, or on a real person's likeness. Services that host user content generally rely on notice-and-takedown regimes, such as the U.S. DMCA's section 512 ([U.S. Copyright Office](https://www.copyright.gov/512/)) and the EU Digital Services Act ([European Commission](https://digital-strategy.ec.europa.eu/en/policies/digital-services-act-package)).
 - **Machine-readable licenses help.** VRM files carry license metadata, and avatar hubs such as VRoid Hub let creators set usage conditions ([VRoid Hub API](https://developer.vroid.com/en/api)).
+- **Ideas aren't protected; designs are.** US copyright law doesn't protect an idea or concept, only its particular expression ([17 U.S.C. § 102(b)](https://www.law.cornell.edu/uscode/text/17/102)). So a game can draw its own cowboy hat from the words "cowboy hat", while copying another game's hat model or textures generally needs permission. Trademarks and licensed brands raise separate questions ([portable cosmetics](portable-cosmetics.md#who-decides-rights-and-licenses)).
 
-→ [P-0011](../problems/P-0011-rights-licensing-likeness.md), [P-0012](../problems/P-0012-moderating-imported-identity.md)
+→ [P-0011](../problems/P-0011-rights-licensing-likeness.md), [P-0012](../problems/P-0012-moderating-imported-identity.md), [P-0031](../problems/P-0031-portable-cosmetics.md)
 
 ## 3. Age ratings and children
 
@@ -56,7 +57,9 @@ Anything that lets value move between games or between people attracts fraud and
 
 Console and mobile platforms control their stores, payments and certification, and they set commercial terms for cross-platform features. Documents from the *Epic v. Apple* trial showed a Sony royalty policy tied to cross-platform play ([PC Gamer](https://www.pcgamer.com/sony-charges-for-crossplay-support-to-protect-psn-revenue-documents-show)). Much platform policy is confidential to licensed developers. Contributors **must not share confidential material** here.
 
-→ [P-0021](../problems/P-0021-platform-holder-rules.md)
+Some store rules are public. Apple's App Store rules let games that run on several platforms honor content players got elsewhere, including consumable items, only if those items are also sold as in-app purchases in the app (guideline 3.1.3(b), last updated 16 October 2026) ([Apple](https://developer.apple.com/app-store/review/guidelines/#multiplatform-services)).
+
+→ [P-0021](../problems/P-0021-platform-holder-rules.md), [P-0031](../problems/P-0031-portable-cosmetics.md)
 
 ## 8. Game preservation
 

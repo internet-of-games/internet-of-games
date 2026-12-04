@@ -39,6 +39,12 @@
 - Mozilla, [end of support for Mozilla Hubs](https://support.mozilla.org/en-US/kb/end-support-mozilla-hubs)
 - AT Protocol, [independent PLC directory organization](https://atproto.com/blog/plc-directory-org) · TechCrunch, [Bluesky active users in 2026](https://techcrunch.com/2026/08/11/blueskys-active-user-base-is-shrinking-as-its-focus-expands-beyond-the-app/)
 - SD Times, [Linux Foundation launches Open Metaverse Foundation](https://sdtimes.com/software-development/linux-foundation-launches-open-metaverse-foundation/)
+- Engadget, [Microsoft announces the Avatar Marketplace and unlockable apparel (2009)](https://www.engadget.com/2009/06/01/microsoft-announces-avatar-marketplace-unlockable-apparel/) · VGC, [the Xbox Avatar Editor app is closing (2024)](https://videogameschronicle.com/news/the-xbox-avatar-editor-app-is-closing-due-to-low-engagement)
+- PlayStation Blog, [PlayStation Home redesign (2011)](https://blog.playstation.com/2011/11/02/playstation-home-redesign-coming-this-thursday/)
+- Blizzard, [Take the Nexus Challenge](https://news.blizzard.com/heroes-of-the-storm/20327397) · Game Informer, [Nexus Challenge offers an Overwatch skin (2016)](https://www.gameinformer.com/b/news/archive/2016/11/05/heroes-of-the-storm-nexus-challenge-event-offers-overwatch-skin.aspx)
+- Valve, [Steamworks inventory item schema](https://partner.steamgames.com/doc/features/inventory/schema) · [ISteamInventory API](https://partner.steamgames.com/doc/api/ISteamInventory)
+- Epic Games, [cross-game ownership in Fortnite and Rocket League (2023)](https://www.fortnite.com/news/use-items-across-fortnite-and-rocket-league-with-cross-game-ownership)
+- Roblox, [layered accessories](https://create.roblox.com/docs/avatar/layered-accessories) · [layered accessory specifications](https://create.roblox.com/docs/avatar/layered-accessories/specifications) · [avatar settings](https://create.roblox.com/docs/studio/avatar-settings)
 
 ## Standards and specifications
 
@@ -57,6 +63,7 @@
 - Metaverse Standards Forum, [Interoperable Characters/Avatars group](https://metaverse-standards.org/domain-groups/interoperable-characters-avatars/) · [avatar standards SDO session](https://metaverse-standards.org/event/special-sdo-session-avatar-standards-communication/)
 - OMI, [glTF extensions and stage process](https://github.com/omigroup/gltf-extensions) · OMA3, [Inter-World Portaling System](https://github.com/oma3dao/iwps-specification)
 - [Matrix specification](https://spec.matrix.org/latest/) · [AT Protocol](https://atproto.com/) · [C2PA content credentials](https://c2pa.org/)
+- Khronos, [KHR_materials_variants](https://github.com/KhronosGroup/glTF/blob/main/extensions/2.0/Khronos/KHR_materials_variants/README.md) · VRM Consortium, [VRM 1.0 humanoid](https://github.com/vrm-c/vrm-specification/blob/master/specification/VRMC_vrm-1.0/humanoid.md) · [VRM 1.0 metadata](https://github.com/vrm-c/vrm-specification/blob/master/specification/VRMC_vrm-1.0/meta.md)
 
 ## Security
 
@@ -77,6 +84,7 @@
 - U.S. Copyright Office, [section 512](https://www.copyright.gov/512/)
 - FCC, [portability: keeping your phone number when changing service providers](https://www.fcc.gov/guides/portability-keeping-your-phone-number-when-changing-service-providers) · UK government, [Retail Banking Market Investigation Order 2017](https://www.gov.uk/government/publications/retail-banking-market-investigation-order-2017)
 - Justia, [trademark filings by Random Games Company](https://trademark.justia.com/owners/random-games-company-inc-5004361)
+- U.S. Code, [17 U.S.C. § 102: subject matter of copyright](https://www.law.cornell.edu/uscode/text/17/102) · Apple, [App Store Review Guidelines](https://developer.apple.com/app-store/review/guidelines/) (guideline 3.1.3(b), last updated 16 October 2026)
 
 ## Licenses and governance
 

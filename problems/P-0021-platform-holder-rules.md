@@ -6,8 +6,8 @@ phase: 3
 status: open
 difficulty: high
 champion: unassigned
-related: [P-0002, P-0004, P-0017, P-0019, P-0020, P-0029, P-0030]
-last_reviewed: 2026-11-15
+related: [P-0002, P-0004, P-0017, P-0019, P-0020, P-0029, P-0030, P-0031]
+last_reviewed: 2026-12-04
 ---
 
 # P-0021: Platform-holder rules
@@ -22,6 +22,7 @@ Most players in the biggest games play on consoles or phones. Platform holders h
 
 - **Epic Online Services** shows that cross-platform account and friend services can work across major platforms and stores ([Epic](https://onlineservices.epicgames.com/)).
 - **Much platform policy is confidential**, available only to licensed developers under non-disclosure agreements.
+- **Apple's App Store rules are public.** Games that run on several platforms may honor items players got elsewhere, including consumables, only if those items are also sold as in-app purchases in the app (guideline 3.1.3(b), last updated 16 October 2026) ([Apple](https://developer.apple.com/app-store/review/guidelines/#multiplatform-services)). This bears on P-0021-Q1 and P-0021-Q3, and on cosmetics that travel between games ([P-0031](P-0031-portable-cosmetics.md)).
 
 ## Approach
 

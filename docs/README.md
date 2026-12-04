@@ -11,6 +11,7 @@ Suggested order for newcomers:
 7. [Working with upstream groups](upstream.md): how to take part in each group whose standards we build on, and on what terms.
 8. [Layer model](layer-model.md): how the pieces fit together.
 9. [What should travel between games](portability-matrix.md): what carries over, and what deliberately doesn't.
+   - [Portable cosmetics](portable-cosmetics.md): how the hats and outfits you earn could follow you, drawn in each game's own style.
 10. [Design principles](design-principles.md): rules learned from earlier failures.
 11. [Universality requirements](universality-requirements.md): what every design must allow, so that no kind of game is left out.
 12. [Threat model](threat-model.md): what we protect, in priority order, and the threats every proposal must address.

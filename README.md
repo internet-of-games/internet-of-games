@@ -34,7 +34,7 @@ You keep a small document called a **Carryfile**. It points to your identity, yo
 
 Every game keeps its own rules, economy and art style. A pixel-art game draws you in pixels, and a cartoon game draws you as a cartoon. Each game also decides what your history means in its world. Nintendo's amiibo already works this way inside one company: one figure works in many games, and each game decides what it does ([details](docs/prior-art.md#nintendo-amiibo)).
 
-> 📖 **Go deeper:** [What should travel between games](docs/portability-matrix.md) · [Why we call it a Carryfile](docs/decisions/ADR-0010-call-the-player-document-a-carryfile.md) · [Design principles](docs/design-principles.md)
+> 📖 **Go deeper:** [How cosmetics could travel](docs/portable-cosmetics.md) · [What should travel between games](docs/portability-matrix.md) · [Why we call it a Carryfile](docs/decisions/ADR-0010-call-the-player-document-a-carryfile.md) · [Design principles](docs/design-principles.md)
 
 ## Built in layers
 

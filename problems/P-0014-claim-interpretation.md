@@ -6,7 +6,7 @@ phase: 1
 status: open
 difficulty: medium
 champion: unassigned
-related: [P-0013, P-0015, P-0019, P-0022]
+related: [P-0013, P-0015, P-0019, P-0022, P-0031]
 last_reviewed: 2026-11-15
 ---
 
@@ -36,6 +36,8 @@ then grant local title "Veteran of Game A"
 Optionally, issuers could publish hints such as difficulty or rarity ("3% of players"). Receiving games are free to ignore them.
 
 A fuller sketch, comparing fixed-shape rules with a general expression language and including offers and examples, is in a [spike](../docs/spikes/2026-11-24-claim-interpretation-rules.md).
+
+Imported cosmetics are a common case: a game might grant its own hat for a foreign hat, or only a title. The fallback ladder in [P-0031](P-0031-portable-cosmetics.md) describes the choices a receiving game has.
 
 ## Constraints
 

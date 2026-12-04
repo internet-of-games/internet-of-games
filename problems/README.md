@@ -37,6 +37,7 @@ Each problem doc describes one sub-problem of the [mission](../docs/problem-stat
 | [P-0007](P-0007-age-and-eligibility.md) | Age and eligibility signals across games | identity | high | open |
 | [P-0009](P-0009-cross-style-translation.md) | Cross-style appearance translation | appearance | research | open |
 | [P-0012](P-0012-moderating-imported-identity.md) | Moderating imported names and avatars | appearance | high | open |
+| [P-0031](P-0031-portable-cosmetics.md) | Cosmetics that travel between games and art styles | appearance | high | open |
 | [P-0017](P-0017-world-handoff.md) | World-to-world handoff | presence | medium | open |
 | [P-0029](P-0029-world-addressing-and-links.md) | World addressing and links | presence | high | open |
 | [P-0019](P-0019-cross-game-entitlements.md) | Cross-game rewards as entitlements | ownership | medium | open |

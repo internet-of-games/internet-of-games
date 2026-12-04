@@ -6,7 +6,7 @@ phase: 2
 status: open
 difficulty: medium
 champion: unassigned
-related: [P-0002, P-0011, P-0014, P-0020, P-0021, P-0027]
+related: [P-0002, P-0011, P-0014, P-0020, P-0021, P-0027, P-0031]
 last_reviewed: 2026-11-24
 ---
 
@@ -23,6 +23,9 @@ Cross-game rewards are the most visible, most fun payoff of interoperability, an
 - **LEGO styles in Fortnite** were granted free to people who owned the original outfits, all within one company ([PC Gamer](https://www.pcgamer.com/fortnite-is-adding-a-lego-themed-survival-crafting-mode-that-includes-lego-versions-of-over-1200-pre-existing-skins)).
 - **Amiibo unlocks:** tapping a figure unlocks content defined by each game ([Nintendo FAQ](https://en-americas-support.nintendo.com/app/answers/detail/a_id/13260/p/603/c/947)).
 - **Cross-promotions between games** are common commercially, but each one is a one-off business deal.
+- **Steam promo items** let a game grant items to players who own another game, have played it for a set time, or have earned a named achievement in it ([prior art](../docs/prior-art.md#steam-promo-items)).
+- **Blizzard's Nexus Challenge** gave an Overwatch skin to players who played Heroes of the Storm with a friend in late 2016 ([prior art](../docs/prior-art.md#blizzards-nexus-challenge)).
+- **Cosmetics that stay part of the player's look,** rather than one-off grants, are explored in [P-0031](P-0031-portable-cosmetics.md).
 
 ## A sketch: an "offer"
 

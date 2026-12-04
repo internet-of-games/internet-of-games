@@ -30,8 +30,8 @@ Problems: [P-0003](../problems/P-0003-player-identifier.md), [P-0004](../problem
 
 ## Layer 2: Appearance
 
-What the player looks like: a portable avatar file, a style-independent description, a 2D portrait, budgets and rights.
-Problems: [P-0008](../problems/P-0008-avatar-baseline.md), [P-0009](../problems/P-0009-cross-style-translation.md), [P-0010](../problems/P-0010-avatar-budgets-and-file-safety.md), [P-0011](../problems/P-0011-rights-licensing-likeness.md), [P-0012](../problems/P-0012-moderating-imported-identity.md).
+What the player looks like: a portable avatar file, a style-independent description, a 2D portrait, budgets and rights, and the cosmetics they've earned ([portable cosmetics](portable-cosmetics.md)).
+Problems: [P-0008](../problems/P-0008-avatar-baseline.md), [P-0009](../problems/P-0009-cross-style-translation.md), [P-0010](../problems/P-0010-avatar-budgets-and-file-safety.md), [P-0011](../problems/P-0011-rights-licensing-likeness.md), [P-0012](../problems/P-0012-moderating-imported-identity.md), [P-0031](../problems/P-0031-portable-cosmetics.md).
 
 ## Layer 3: History
 

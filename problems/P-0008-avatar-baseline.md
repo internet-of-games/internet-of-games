@@ -6,7 +6,7 @@ phase: 1
 status: open
 difficulty: medium
 champion: unassigned
-related: [P-0009, P-0010, P-0011]
+related: [P-0009, P-0010, P-0011, P-0031]
 last_reviewed: 2026-11-24
 ---
 
@@ -54,7 +54,7 @@ Our current lean is option 1.
 ## Open questions
 
 - **P-0008-Q1:** Use VRM 1.0 now, or wait for the Khronos character extensions?
-- **P-0008-Q2:** How should non-humanoid characters such as creatures and vehicles be handled ([OQ-6](../docs/open-questions.md#scope))?
+- **P-0008-Q2:** How should non-humanoid characters such as creatures and vehicles be handled ([OQ-6](../docs/open-questions.md#scope))? Cosmetic slots face the same question ([P-0031-Q7](P-0031-portable-cosmetics.md#open-questions)).
 - **P-0008-Q3:** What's the state of VRM support in Unreal, and who could help?
 - **P-0008-Q4:** What should the baseline say about animation? Should games retarget their own animations, or should avatars carry some?
 

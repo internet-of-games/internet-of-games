@@ -6,7 +6,7 @@ phase: 2
 status: open
 difficulty: high
 champion: unassigned
-related: [P-0007, P-0010, P-0011, P-0016]
+related: [P-0007, P-0010, P-0011, P-0016, P-0031]
 last_reviewed: 2026-11-15
 ---
 
@@ -16,7 +16,7 @@ last_reviewed: 2026-11-15
 
 ## Why it matters
 
-Every game that shows user-created content takes responsibility for it. Imported names and avatars come from outside a game's own creator tools and filters, so they arrive unchecked. Without moderation hooks, no responsible game can accept them.
+Every game that shows user-created content takes responsibility for it. Imported names and avatars come from outside a game's own creator tools and filters, so they arrive unchecked. Without moderation hooks, no responsible game can accept them. Cosmetic items from other games, especially ones players made themselves, arrive the same way ([P-0031](P-0031-portable-cosmetics.md)).
 
 ## What exists today
 

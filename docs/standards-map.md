@@ -48,6 +48,7 @@ The **Fit** column is our current thinking, not a decision. Decisions happen in 
 | Khronos character and avatar extensions | Khronos 3D Formats Working Group, with the VRM Consortium | In development. A Character and Avatar group formed in October 2025, and its first extensions (spring bones, toon shading, marking a model as a character) were planned for review in late 2026 ([slides](https://www.khronos.org/assets/uploads/developers/presentations/glTF_2_1_and_Beyond_-_SIGGRAPH_Jul26.pdf)) | Track it closely. Long term, our baseline should follow these |
 | Interoperable Characters/Avatars Working Group | [Metaverse Standards Forum](https://metaverse-standards.org/domain-groups/interoperable-characters-avatars/) | Chartered in August 2023. Listed deliverables include an avatar translation framework, test assets and a validation tool | Coordinate with them; we should reuse their test assets rather than duplicate them |
 | MPEG Avatar Representation Format | ISO/IEC MPEG | Presented to the Forum as a framework for avatar storage and exchange ([event](https://metaverse-standards.org/event/special-sdo-session-avatar-standards-communication/)) | Watch |
+| [KHR_materials_variants](https://github.com/KhronosGroup/glTF/blob/main/extensions/2.0/Khronos/KHR_materials_variants/README.md) | Khronos | Ratified glTF 2.0 extension (status read on 2026-12-04) | Stores several sets of materials for the same geometry, such as color versions of one item. Useful for cosmetic colorways, but it can't change shapes or art styles ([P-0031](../problems/P-0031-portable-cosmetics.md)) |
 | OpenUSD | Alliance for OpenUSD | Widely used for authoring | Mainly a content-creation format; glTF is the delivery format for games |
 
 ## World behavior (adjacent to our scope)
@@ -103,3 +104,4 @@ How to take part in each of these groups, and on what terms, is in [Working with
 4. **A shared avatar safety and budget profile** that works across engines ([P-0010](../problems/P-0010-avatar-budgets-and-file-safety.md)).
 5. **Conventions for interpreting foreign claims** ([P-0014](../problems/P-0014-claim-interpretation.md)).
 6. **Engine-native libraries.** DID and credential tooling exists mostly for web and server languages, not for GDScript, Unity C# or Unreal C++ ([P-0025](../problems/P-0025-developer-adoption-cost.md)).
+7. **A shared vocabulary of cosmetic slots and item kinds,** so that a hat earned in one game means something in any other ([P-0031](../problems/P-0031-portable-cosmetics.md)).

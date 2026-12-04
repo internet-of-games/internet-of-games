@@ -1,6 +1,6 @@
 # Prior art
 
-*Last reviewed: 2026-11-24*
+*Last reviewed: 2026-12-04*
 
 People have tried to carry characters, items and identity between experiences many times. This page records what was tried, what happened, and **what each attempt teaches**. Those lessons feed directly into the [design principles](design-principles.md).
 
@@ -13,9 +13,14 @@ People have tried to carry characters, items and identity between experiences ma
 | [Disney Infinity](#disney-infinity) | Characters across play sets | One publisher | Discontinued in 2016, online services ended in 2017 | When the publisher exits, the cross-game layer dies |
 | [Pokémon HOME](#pokémon-home) | Individual creatures | One franchise, many games | Active | The target game decides what's allowed in |
 | [LEGO styles in Fortnite](#lego-styles-in-fortnite) | Outfits, re-made in another art style | One company | Active | Changing art style means re-authoring or describing the look, and licensing gates it |
+| [Fortnite and Rocket League](#fortnite-and-rocket-league-cross-game-ownership) | Some car bodies, decals and wheels, owned in both games | Two games, one company | Active since December 2023 | Shared ownership works when one company owns both games, and even then only for chosen items |
 | [Mii](#mii) | A character described by parameters | One platform | Long-running | A *description* can be drawn in many styles; a mesh can't |
+| [Roblox layered clothing](#roblox-layered-clothing) | Clothing that fits many body shapes | One platform | Active | Fit is solvable with a shared skeleton, and each experience still has the last word |
 | [Platform achievements](#platform-achievements-and-accounts) | Achievement history | One platform | Universal | Players value a meta-identity, but it's locked to the platform |
 | [Epic Online Services](#platform-achievements-and-accounts) | Account, friends, achievements | Any engine or store, one company | Active and free | Identity infrastructure can be free if it serves a strategy |
+| [Xbox avatar items](#xbox-avatar-items) | Avatar clothes that Xbox 360 games awarded | One platform | Original avatars remain; the newer Avatar Editor app was set to close in January 2025 | A platform wardrobe lasts only as long as the platform keeps it |
+| [Steam promo items](#steam-promo-items) | Items granted for owning, playing or achieving in another game | One platform | Active | Receipt-style grants already work at platform scale |
+| [Blizzard's Nexus Challenge](#blizzards-nexus-challenge) | Playing one game unlocked cosmetics in another | One publisher | A promotion in 2016 | Cross-game rewards make popular promotions |
 | [PlayStation Home](#playstation-home) | A social avatar and spaces | One platform | Closed in 2015 | Platform social worlds can close with no successor |
 | [Ready Player Me](#ready-player-me) | Hosted cross-app avatars | Thousands of apps | Acquired, public services shut down January 2026 | **File-first, service-optional** |
 | [VRoid Hub](#vroid-hub) | VRM avatars with usage conditions | Apps that integrate its API | Active | License metadata plus consent flows are practical |
@@ -60,11 +65,23 @@ When LEGO Fortnite launched in December 2023, more than 1,200 existing Fortnite 
 
 **Lesson:** even one company controlling everything had to make a new version of every outfit for a new art style. Moving across styles needs either per-style authoring or a style-independent description that each game renders in its own way. Licensing applies at every step. See [P-0009](../problems/P-0009-cross-style-translation.md) and [P-0011](../problems/P-0011-rights-licensing-likeness.md).
 
+## Fortnite and Rocket League cross-game ownership
+
+Since 8 December 2023, players who use the same Epic Games account in Fortnite and Rocket League own some car bodies, decals and wheels in both games, whichever game they got them in ([Epic Games](https://www.fortnite.com/news/use-items-across-fortnite-and-rocket-league-with-cross-game-ownership)).
+
+**Lesson:** true cross-game ownership is possible when one company owns both games, their art and their stores. Even then, it covers a chosen set of items rather than everything. See [P-0031](../problems/P-0031-portable-cosmetics.md).
+
 ## Mii
 
 Nintendo's Mii characters are built from a set of parameters (face shape, hairstyle, colors, proportions) rather than being a fixed mesh. That lets many games draw the same Mii in their own style ([Wikipedia](https://en.wikipedia.org/wiki/Mii)).
 
 **Lesson:** a **description** of a character travels across art styles far better than a 3D file does. This is the basis of the "appearance descriptor" idea in [P-0009](../problems/P-0009-cross-style-translation.md).
+
+## Roblox layered clothing
+
+Roblox's layered clothing fits garments over many body shapes. Each garment carries two extra meshes, called cages: an inner cage that sets how it wraps the body, and an outer cage that other layers wrap over. Garments must be rigged to Roblox's R15 skeleton ([Roblox](https://create.roblox.com/docs/avatar/layered-accessories); [specifications](https://create.roblox.com/docs/avatar/layered-accessories/specifications)). Each experience can still replace players' body parts, clothing and accessories, or hide clothing that's too big for it, through its avatar settings ([Roblox](https://create.roblox.com/docs/studio/avatar-settings)).
+
+**Lesson:** making clothes fit many bodies is solvable when everyone shares a skeleton, and receiving worlds still need the last word. See [P-0031](../problems/P-0031-portable-cosmetics.md).
 
 ## Platform achievements and accounts
 
@@ -72,11 +89,29 @@ Console and PC platforms have offered cross-game achievement histories and frien
 
 **Lesson:** players value a meta-identity that spans games, and identity infrastructure can be offered for free. But these identities belong to the platform, and a game can't verify them outside it.
 
+## Xbox avatar items
+
+In June 2009 Microsoft announced avatar clothing that Xbox 360 games could award to players for completing tasks ([Engadget](https://www.engadget.com/2009/06/01/microsoft-announces-avatar-marketplace-unlockable-apparel/)). In November 2024 it said its newer Xbox Avatar Editor app would close on 9 January 2025 because of low engagement. Players would no longer be able to reach the avatars made in that app or the avatar items they had bought, and only purchases made since 1 November 2023 would be refunded. The original Xbox 360-style avatars weren't affected ([VGC](https://videogameschronicle.com/news/the-xbox-avatar-editor-app-is-closing-due-to-low-engagement)).
+
+**Lesson:** a platform-wide wardrobe that many games add to is a workable idea. But items that exist only inside one platform's service last only as long as the platform keeps that service. See [P-0024](../problems/P-0024-durability-when-services-die.md) and [P-0031](../problems/P-0031-portable-cosmetics.md).
+
+## Steam promo items
+
+Steam's inventory service lets a game define items that it grants to players who own another app, have played it for a set number of minutes, or have earned a named achievement. Promo items aren't granted for temporary access to a free title, such as a free weekend or family sharing ([Steamworks](https://partner.steamgames.com/doc/features/inventory/schema)). Because the rules live in the item definitions on Steam, a game can safely request these grants from the player's own machine ([API reference](https://partner.steamgames.com/doc/api/ISteamInventory)).
+
+**Lesson:** the receipt model already works at platform scale: one game honors what a player did in another. What's missing is a version that works across platforms, without one company holding the rules. See [P-0019](../problems/P-0019-cross-game-entitlements.md) and [P-0031](../problems/P-0031-portable-cosmetics.md).
+
+## Blizzard's Nexus Challenge
+
+In late 2016 Blizzard gave an Overwatch skin, spray and portrait, plus rewards in Heroes of the Storm itself, to players who teamed up with a friend for 15 Heroes of the Storm matches between 15 November and 4 January ([Blizzard](https://news.blizzard.com/heroes-of-the-storm/20327397); [Game Informer](https://www.gameinformer.com/b/news/archive/2016/11/05/heroes-of-the-storm-nexus-challenge-event-offers-overwatch-skin.aspx)).
+
+**Lesson:** playing one game to unlock a cosmetic in another is a proven promotion when one company owns both games. It's the receipt model, run as a one-off. See [P-0019](../problems/P-0019-cross-game-entitlements.md) and [P-0031](../problems/P-0031-portable-cosmetics.md).
+
 ## PlayStation Home
 
-Sony's social world for PS3 closed on 31 March 2015 after phased content shutdowns, with no successor ([Game Informer](https://gameinformer.com/b/news/archive/2014/09/26/playstation-home-going-offline-in-europe-on-march-31-2015)).
+Sony's social world for PS3 closed on 31 March 2015 after phased content shutdowns, with no successor ([Game Informer](https://gameinformer.com/b/news/archive/2014/09/26/playstation-home-going-offline-in-europe-on-march-31-2015)). Games connected to it too. In November 2011, for example, an Uncharted 3 event in Home gave players content for the Uncharted 3 game as well as extra Home rewards ([PlayStation Blog](https://blog.playstation.com/2011/11/02/playstation-home-redesign-coming-this-thursday/)).
 
-**Lesson:** a platform can close the spaces where people's avatars and belongings lived, so nothing important should exist *only* inside one service.
+**Lesson:** a platform can close the spaces where people's avatars and belongings lived, so nothing important should exist *only* inside one service. See [P-0031](../problems/P-0031-portable-cosmetics.md).
 
 ## Ready Player Me
 

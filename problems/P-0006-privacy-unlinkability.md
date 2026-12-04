@@ -6,7 +6,7 @@ phase: 1
 status: open
 difficulty: high
 champion: unassigned
-related: [P-0003, P-0004, P-0007, P-0013, P-0017, P-0018, P-0023, P-0028]
+related: [P-0003, P-0004, P-0007, P-0013, P-0017, P-0018, P-0023, P-0028, P-0031]
 last_reviewed: 2026-11-24
 ---
 
@@ -38,7 +38,7 @@ At the same time, the [vision](../VISION.md) wants a *recognizable* persistent c
 
 ## A subtle risk: the avatar is a fingerprint
 
-Even with separate identifiers, **an identical avatar file or hash** in two games could link a player. Mitigations to explore: re-encoding avatars per game, not exposing raw hashes to other players, and letting players use different avatars in private mode.
+Even with separate identifiers, **an identical avatar file or hash** in two games could link a player. Mitigations to explore: re-encoding avatars per game, not exposing raw hashes to other players, and letting players use different avatars in private mode. Rare cosmetic items can link a player the same way ([P-0031](P-0031-portable-cosmetics.md)).
 
 ## Constraints
 

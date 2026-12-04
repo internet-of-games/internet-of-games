@@ -6,7 +6,7 @@ phase: 1
 status: open
 difficulty: high
 champion: unassigned
-related: [P-0008, P-0009, P-0012, P-0019, P-0023]
+related: [P-0008, P-0009, P-0012, P-0019, P-0023, P-0031]
 last_reviewed: 2026-11-15
 ---
 
@@ -19,6 +19,7 @@ last_reviewed: 2026-11-15
 - **Games don't own everything they show.** Sports games license teams and players for specific products ([why-not-yet §1](../docs/why-not-yet.md#1-the-licenses-dont-stretch)). Even tattoos on licensed athletes have led to lawsuits ([U.S. Copyright Office summary](https://www.copyright.gov/fair-use/summaries/Alexander-v-Take-Two-Interactive-Software-Inc-No-18-CV-966-S-D-Ill-Sept-25-2024.pdf)).
 - **Players don't own what games sell them.** Game terms usually grant licenses, not ownership ([VGC](https://videogameschronicle.com/news/virtual-currencies-are-fictions-take-two-argues-in-microtransaction-theft-lawsuit)).
 - **Avatars made in a game's own character creator** are usually built from that game's art, which the player can't export.
+- **Cosmetics raise the same questions, item by item.** A game's own designs, licensed items and players' own designs each need clear terms before they can travel ([P-0031](P-0031-portable-cosmetics.md)).
 - **Players might upload infringing avatars** (famous characters, real people), and the games displaying them take on risk.
 
 ## What exists today
