@@ -1,6 +1,10 @@
 # Glossary
 
+**Accolade.** A signed claim about a role or a record built up over time, such as "squad leader, 50+ winning squads", rather than about one moment. Games can show accolades in bios and titles, or react to them in dialogue. See [P-0032](../problems/P-0032-reacting-to-the-whole-player.md).
+
 **Account linking.** Connecting a player's portable identity to their existing account in a game, without replacing that account. See [P-0004](../problems/P-0004-account-linking.md).
+
+**AI helper.** An AI assistant that works for the player, not for a game. It explains, sums up and sets up what the player's Carryfile shares, and asks before changing anything. See [P-0034](../problems/P-0034-ai-helpers-for-players.md).
 
 **Appearance descriptor.** A proposed style-independent description of how a character looks: hair, colors, build, signature items and so on. Any game can render it in its own art style. See [P-0009](../problems/P-0009-cross-style-translation.md).
 
@@ -46,6 +50,8 @@
 
 **Pairwise identifier.** A different identifier for each game, so games can't correlate a player by comparing identifiers. See [P-0006](../problems/P-0006-privacy-unlinkability.md).
 
+**Persona.** A saved set of sharing choices that a player uses in some games, possibly with its own identifier, name and look. See [P-0033](../problems/P-0033-choosing-what-each-game-sees.md) and [OQ-7](open-questions.md#scope).
+
 **Player passport.** The working name for the Carryfile until [ADR-0010](decisions/ADR-0010-call-the-player-document-a-carryfile.md). It isn't our name, because "PLAYER PASSPORT" is another company's registered trademark ([OQ-1](open-questions.md#naming)).
 
 **Problem doc.** A numbered document (`P-0001` and up) in [problems/](../problems/README.md) that describes one sub-problem: why it matters, what exists, constraints, success criteria and open questions.
@@ -59,6 +65,10 @@
 **SD-JWT.** Selective Disclosure for JSON Web Tokens ([RFC 9901](https://www.rfc-editor.org/rfc/rfc9901.html)). It lets a holder reveal only some claims from a signed credential.
 
 **Selective disclosure.** Showing only the claims needed, such as "over 13" rather than a birthdate.
+
+**Shared tag.** A plain keyword on an accolade, such as *leader* or *builder*, that lets a game react to accolades from games it has never heard of. See [P-0032](../problems/P-0032-reacting-to-the-whole-player.md).
+
+**Sharing record.** The list a Carryfile app keeps of what it showed each game, and when. See [P-0033](../problems/P-0033-choosing-what-each-game-sees.md).
 
 **Slot (cosmetic).** A shared name for where an item goes, such as head, torso or aura. Each game maps slots to its own attachment points, on any body. See [P-0031](../problems/P-0031-portable-cosmetics.md).
 
@@ -79,3 +89,5 @@
 **Walled garden.** A platform where identity, content and purchases stay inside the platform owner's control.
 
 **Wardrobe.** The cosmetics a player carries in their Carryfile. Each item has a signed receipt, and can add a description, files and terms. See [portable cosmetics](portable-cosmetics.md).
+
+**Whole-you view.** A view, outside any game, of everything a player's Carryfile holds and what each game was shown. Every Carryfile app must offer one ([ADR-0011](decisions/ADR-0011-let-players-always-see-their-whole-carryfile.md)). See [the whole you](the-whole-you.md).

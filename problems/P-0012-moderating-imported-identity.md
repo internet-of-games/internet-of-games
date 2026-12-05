@@ -6,7 +6,7 @@ phase: 2
 status: open
 difficulty: high
 champion: unassigned
-related: [P-0007, P-0010, P-0011, P-0016, P-0031]
+related: [P-0007, P-0010, P-0011, P-0016, P-0031, P-0032]
 last_reviewed: 2026-11-15
 ---
 
@@ -39,7 +39,7 @@ Every game that shows user-created content takes responsibility for it. Imported
 
 ## Candidate directions
 
-1. **Treat names as display-only**, re-checked locally against each game's own rules (profanity, impersonation, uniqueness).
+1. **Treat names as display-only**, re-checked locally against each game's own rules (profanity, impersonation, uniqueness). Bios that players write need the same checks ([P-0032](P-0032-reacting-to-the-whole-player.md)).
 2. **Hold for review.** A new avatar is shown only to its owner until it passes local checks.
 3. **Shared, opt-in hash lists** for content that is illegal everywhere, run through established industry and legal processes, not by this project.
 

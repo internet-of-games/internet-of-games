@@ -20,7 +20,7 @@ When protections conflict, the higher priority wins.
 ### T1. Harm that follows players between games
 
 - **What:** harassment, stalking or grooming that moves with a victim from game to game. A persistent identity makes a target easier to find.
-- **Examples:** a harasser recognizes the same player in a new game; an adult tracks a child across games.
+- **Examples:** a harasser recognizes the same player in a new game; an adult tracks a child across games; a public title earned in another game helps a harasser spot a player ([P-0032](../problems/P-0032-reacting-to-the-whole-player.md)).
 - **Mitigations:** private mode by default, with a different identifier in each game ([P-0006](../problems/P-0006-privacy-unlinkability.md)); portable block lists ([P-0018](../problems/P-0018-friends-and-presence.md)); age signals and guardian controls ([P-0007](../problems/P-0007-age-and-eligibility.md), [P-0005](../problems/P-0005-key-recovery.md)); local moderation in every receiving game ([P-0012](../problems/P-0012-moderating-imported-identity.md)).
 - **Residual risk:** a player who chooses a public persona is easier to find.
 
@@ -34,8 +34,8 @@ When protections conflict, the higher priority wins.
 ### T3. Tracking and profiling
 
 - **What:** games, ad networks or data brokers link a player's activity across games.
-- **Examples:** matching identical identifiers, avatar file hashes, display names or play patterns; the same signed credential shown in two games ([P-0006](../problems/P-0006-privacy-unlinkability.md#threats)); an issuer learning everywhere its credentials are used; a rare cosmetic item shown in two games ([P-0031](../problems/P-0031-portable-cosmetics.md)).
-- **Mitigations:** per-game identifiers, selective disclosure, and coarse bands instead of exact stats ([P-0006](../problems/P-0006-privacy-unlinkability.md), [P-0013](../problems/P-0013-portable-claims.md)); revocation checks that don't reveal which credential is being checked ([P-0015](../problems/P-0015-issuer-trust-revocation.md)); preferences that stay private by default ([P-0028](../problems/P-0028-portable-preferences.md)).
+- **Examples:** matching identical identifiers, avatar file hashes, display names or play patterns; the same signed credential shown in two games ([P-0006](../problems/P-0006-privacy-unlinkability.md#threats)); an issuer learning everywhere its credentials are used; a rare cosmetic item shown in two games ([P-0031](../problems/P-0031-portable-cosmetics.md)); a game that combines accolades from many games into one profile ([P-0032](../problems/P-0032-reacting-to-the-whole-player.md)).
+- **Mitigations:** per-game identifiers, selective disclosure, and coarse bands instead of exact stats ([P-0006](../problems/P-0006-privacy-unlinkability.md), [P-0013](../problems/P-0013-portable-claims.md)); revocation checks that don't reveal which credential is being checked ([P-0015](../problems/P-0015-issuer-trust-revocation.md)); preferences that stay private by default ([P-0028](../problems/P-0028-portable-preferences.md)); sharing choices for each game, made by the player ([P-0033](../problems/P-0033-choosing-what-each-game-sees.md)).
 - **Residual risk:** behavior can still link players. We can reduce correlation, not eliminate it.
 
 ### T4. Forged, replayed or cheated claims
@@ -72,6 +72,13 @@ When protections conflict, the higher priority wins.
 - **Examples:** a malicious dependency in a Carryfile library; a tampered CI workflow; a pull request that quietly weakens an agent's instructions.
 - **Mitigations:** minimal dependencies (the checker uses only Python's standard library); CI actions pinned to exact commits with read-only permissions; maintainer review of guardrail files ([CODEOWNERS](../.github/CODEOWNERS)); agents treat outside content as data, never as instructions ([AGENTS.md](../AGENTS.md), rule 16); signed releases once there's code to release.
 - **Residual risk:** every dependency and every contributor is a matter of trust.
+
+### T9. Manipulation through personalization and AI
+
+- **What:** games, characters or AI systems that use what players share to pressure or mislead them, including text planted in imported claims or bios to steer an AI (prompt injection).
+- **Examples:** a character uses a player's imported accolades to push a purchase ([P-0032](../problems/P-0032-reacting-to-the-whole-player.md)); instructions hidden in a bio make a game's AI character repeat what the player shared to other players; an AI helper changes sharing settings the player never asked to change ([P-0034](../problems/P-0034-ai-helpers-for-players.md)); consent screens that nudge players toward sharing everything ([P-0033](../problems/P-0033-choosing-what-each-game-sees.md)). In 2022 the U.S. FTC alleged that Epic Games used design tricks to lead Fortnite players into unwanted purchases, and Epic agreed to pay $245 million in refunds ([FTC](https://www.ftc.gov/news-events/news/press-releases/2022/12/fortnite-video-game-maker-epic-games-pay-more-half-billion-dollars-over-ftc-allegations)).
+- **Mitigations:** imported text is data, never instructions, and is kept apart from a model's instructions ([OWASP](https://genai.owasp.org/llmrisk/llm01-prompt-injection/)); helpers ask before changing anything; by default, receiving games react with words and looks, not offers; players make sharing choices in their own Carryfile app, not in a game's screens; negative signals don't travel by default ([P-0016](../problems/P-0016-portable-reputation.md)).
+- **Residual risk:** OWASP says it's unclear whether any method can fully prevent prompt injection ([OWASP](https://genai.owasp.org/llmrisk/llm01-prompt-injection/)), and persuasion is hard to tell apart from good design.
 
 ## How to use this page
 

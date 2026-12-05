@@ -33,6 +33,7 @@ The goal is for **everything that makes up a player** to be able to travel: thei
 | Friends and blocks | 🔜 | Opt-in; portable *blocks* may come first | The player and the game | Safety first, presence after | [P-0018](../problems/P-0018-friends-and-presence.md) |
 | Cosmetic rewards | 🔜 | Game B **grants** its own item to holders of a Game A credential | Game B | A promotion, not a transfer of value | [P-0019](../problems/P-0019-cross-game-entitlements.md) |
 | Cosmetics you wear (your wardrobe) | 🔜 | A wardrobe entry: a signed receipt, a style-independent description and, where the maker's terms allow, the item's own files | The receiving game shows the file, draws its own version, gives a nod or shows nothing | Self-expression travels without moving value | [P-0031](../problems/P-0031-portable-cosmetics.md) |
+| Reactions to the whole player: bios, titles and dialogue drawn from several games | 🔜 | Signed accolades the player chose to share with that game, rounded, with optional shared tags | The receiving game writes its own lines, or ignores them | Recognition for who the player is, without importing power | [P-0032](../problems/P-0032-reacting-to-the-whole-player.md) |
 | Purchased items from another game | 🔒 | Entitlements first; true cross-game ownership once rights holders and platforms agree | The selling game, plus the receiving game | Licenses and platform store rules | [P-0019](../problems/P-0019-cross-game-entitlements.md), [P-0021](../problems/P-0021-platform-holder-rules.md) |
 | Licensed content (league players, film characters, music, brands, real people's likenesses) | 🔒 | Only when the rights holder licenses it across participating games | The rights holder, then each game | License scope, brand safety and likeness rights | [P-0011](../problems/P-0011-rights-licensing-likeness.md) |
 | Avatars built from a game's own art | 🔒 | Only if that game allows export | The originating game | Those assets are the game's IP, not the player's | [P-0011](../problems/P-0011-rights-licensing-likeness.md) |
@@ -51,5 +52,6 @@ The things that never transfer directly (stats, balance-affecting items) are exa
 - show it on a profile
 - give a cosmetic title or outfit
 - have a character mention it in dialogue
+- react to it together with claims from the player's other games, in a bio or a greeting ([P-0032](../problems/P-0032-reacting-to-the-whole-player.md))
 
 …all without touching a single number in its own balance or economy. Nintendo's amiibo has worked this way for about a decade, and Skylanders and Pokémon HOME follow the same pattern ([prior-art.md](prior-art.md)).

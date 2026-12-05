@@ -6,7 +6,7 @@ phase: research
 status: open
 difficulty: research
 champion: unassigned
-related: [P-0012, P-0015, P-0018]
+related: [P-0012, P-0015, P-0018, P-0032]
 last_reviewed: 2026-11-15
 ---
 
@@ -32,7 +32,7 @@ There are real arguments on both sides:
 Until research shows otherwise:
 
 1. **Negative signals never travel by default.**
-2. **Positive signals can be explored.** For example, a game could issue a "good standing for 12 months" credential that the player *chooses* to show. This is lower risk because the player controls it and it can't be used against them without their knowledge.
+2. **Positive signals can be explored.** For example, a game could issue a "good standing for 12 months" credential that the player *chooses* to show. This is lower risk because the player controls it and it can't be used against them without their knowledge. Accolades that players choose to show in bios and titles are one example ([P-0032](P-0032-reacting-to-the-whole-player.md)).
 3. **Portable *blocks* belong to [P-0018](P-0018-friends-and-presence.md).** A player carrying their own block list protects them without judging anyone else publicly.
 
 ## Open questions

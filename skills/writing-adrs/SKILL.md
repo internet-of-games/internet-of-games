@@ -31,7 +31,7 @@ Don't write one for small, easily reversed choices or for open exploration. Use 
    - **Options** (optional): real alternatives only, each with its main trade-off.
    - **Decision:** open with the choice in one sentence ("We will …"), then add only what's needed to apply it.
    - **Consequences:** what gets easier, what gets harder, and what new questions come up.
-   - **Universality and safety:** the effect on every kind of game ([P-0030](../../problems/P-0030-built-for-every-game.md)) and on threats T1–T8 in the [threat model](../../docs/threat-model.md), or "Not applicable: process decision".
+   - **Universality and safety:** the effect on every kind of game ([P-0030](../../problems/P-0030-built-for-every-game.md)) and on the threats in the [threat model](../../docs/threat-model.md), or "Not applicable: process decision".
 5. Stick to one decision. If you find yourself writing "We will also…", that's a second ADR.
 6. Keep implementation out. The ADR's pull request contains the decision and the living-document updates; track follow-up work in issues.
 

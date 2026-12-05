@@ -12,6 +12,7 @@ Suggested order for newcomers:
 8. [Layer model](layer-model.md): how the pieces fit together.
 9. [What should travel between games](portability-matrix.md): what carries over, and what deliberately doesn't.
    - [Portable cosmetics](portable-cosmetics.md): how the hats and outfits you earn could follow you, drawn in each game's own style.
+   - [The whole you](the-whole-you.md): how accolades from one game could show up in another's bios and dialogue, how you choose what each game sees, and how you can always see all of it.
 10. [Design principles](design-principles.md): rules learned from earlier failures.
 11. [Universality requirements](universality-requirements.md): what every design must allow, so that no kind of game is left out.
 12. [Threat model](threat-model.md): what we protect, in priority order, and the threats every proposal must address.

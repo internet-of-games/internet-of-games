@@ -4,7 +4,7 @@
 
 ![A player earns a Golden Cowboy Hat in a western. The hat goes into the wardrobe in their Carryfile, and four other games show it their own way: a 3D world uses the maker's file, a pixel world draws its own pixel hat, a racing world puts a hat on the player's car, and a puzzle world gives a badge.](images/cosmetics-one-hat.svg)
 
-**The idea:** the hats, outfits and other cosmetics you earn in one game become part of your look, and you carry them between games in your [Carryfile](glossary.md). Each game you visit decides what to do with them. It might show the item exactly, draw its own version in its own art style, give you a nod such as a badge, or show nothing. The item never gives anyone an advantage, and nobody sells or trades it between games.
+**The idea:** the hats, outfits and other cosmetics you earn in one game become part of your look, and you carry them between games in your [Carryfile](glossary.md). Each game you visit decides what to do with them. It might show the item exactly, draw its own version in its own art style, give you a nod such as a badge, or show nothing. The item never gives anyone an advantage, and nobody sells or trades it between games. Cosmetics are one part of the story: achievements and accolades can travel too, and you choose what each game sees ([the whole you](the-whole-you.md)).
 
 This page explains how that could work, what's already been tried, and what's hard. It's part of the appearance layer ([layer model](layer-model.md)), and it builds on the avatar baseline ([P-0008](../problems/P-0008-avatar-baseline.md)), the style-independent appearance description ([P-0009](../problems/P-0009-cross-style-translation.md)) and cross-game rewards ([P-0019](../problems/P-0019-cross-game-entitlements.md)).
 

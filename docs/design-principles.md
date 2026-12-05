@@ -1,6 +1,6 @@
 # Design principles
 
-*Last reviewed: 2026-11-15*
+*Last reviewed: 2026-12-04*
 
 Each principle comes from something that went wrong, or right, in earlier attempts ([prior-art.md](prior-art.md)). Proposals in this repository should say how they follow each principle, or why they need an exception.
 
@@ -32,7 +32,7 @@ Identifiers, verification and file formats must work without any one company's s
 ## 6. Private by default
 
 Share the minimum, ask for consent each time, and don't let games correlate a player across titles unless the player chooses that. Never require a birthdate when "over 13" will do.
-*Learned from:* data-protection law and children's privacy rules. → [P-0006](../problems/P-0006-privacy-unlinkability.md), [P-0007](../problems/P-0007-age-and-eligibility.md)
+*Learned from:* data-protection law and children's privacy rules. → [P-0006](../problems/P-0006-privacy-unlinkability.md), [P-0007](../problems/P-0007-age-and-eligibility.md), [P-0033](../problems/P-0033-choosing-what-each-game-sees.md)
 
 ## 7. Imported content is untrusted input
 
@@ -68,3 +68,8 @@ When another community already owns a layer, such as glTF extensions at OMI or K
 
 The standard must work for every kind of game: blockbusters and one-person projects, any genre, engine, platform, age rating or business model, online or fully offline, and between games from different companies or from the same one. Anything that only fits one kind of game belongs in an optional layer, not in the core.
 *Learned from:* the goal itself. A baseline that leaves out whole categories of games isn't a baseline. → [P-0030](../problems/P-0030-built-for-every-game.md), [ADR-0003](decisions/ADR-0003-universal-scope-built-in-risk-order.md)
+
+## 14. You can always see the whole you
+
+Players can see everything their Carryfile holds, and what each game was shown, at any time, outside any game and without any company's service. Each game sees only what the player chooses; the player alone sees all of it.
+*Learned from:* the [Xbox Avatar Editor](prior-art.md#xbox-avatar-items) app, whose closing cost players access to the avatar items they had bought, and the [Dragon Age Keep](prior-art.md#dragon-age-keep), a website outside the games where players could see and shape their history. → [P-0033](../problems/P-0033-choosing-what-each-game-sees.md), [ADR-0011](decisions/ADR-0011-let-players-always-see-their-whole-carryfile.md)

@@ -25,8 +25,8 @@ Problems: [P-0001](../problems/P-0001-neutral-governance-and-ip.md), [P-0002](..
 
 ## Layer 1: Identity
 
-A stable identifier the player controls, linked to each game's existing accounts, with privacy, recovery and age signals.
-Problems: [P-0003](../problems/P-0003-player-identifier.md), [P-0004](../problems/P-0004-account-linking.md), [P-0005](../problems/P-0005-key-recovery.md), [P-0006](../problems/P-0006-privacy-unlinkability.md), [P-0007](../problems/P-0007-age-and-eligibility.md), [P-0028](../problems/P-0028-portable-preferences.md).
+A stable identifier the player controls, linked to each game's existing accounts, with privacy, recovery and age signals. The player chooses what each game sees, can always see all of it, and can get help from AI helpers ([the whole you](the-whole-you.md)).
+Problems: [P-0003](../problems/P-0003-player-identifier.md), [P-0004](../problems/P-0004-account-linking.md), [P-0005](../problems/P-0005-key-recovery.md), [P-0006](../problems/P-0006-privacy-unlinkability.md), [P-0007](../problems/P-0007-age-and-eligibility.md), [P-0028](../problems/P-0028-portable-preferences.md), [P-0033](../problems/P-0033-choosing-what-each-game-sees.md), [P-0034](../problems/P-0034-ai-helpers-for-players.md).
 
 ## Layer 2: Appearance
 
@@ -35,8 +35,8 @@ Problems: [P-0008](../problems/P-0008-avatar-baseline.md), [P-0009](../problems/
 
 ## Layer 3: History
 
-Signed facts about what the player did, how other games interpret them, and how trust and revocation work.
-Problems: [P-0013](../problems/P-0013-portable-claims.md), [P-0014](../problems/P-0014-claim-interpretation.md), [P-0015](../problems/P-0015-issuer-trust-revocation.md), [P-0016](../problems/P-0016-portable-reputation.md).
+Signed facts about what the player did, how other games interpret them, and how trust and revocation work, including bios, titles and dialogue that react to several games at once.
+Problems: [P-0013](../problems/P-0013-portable-claims.md), [P-0014](../problems/P-0014-claim-interpretation.md), [P-0015](../problems/P-0015-issuer-trust-revocation.md), [P-0016](../problems/P-0016-portable-reputation.md), [P-0032](../problems/P-0032-reacting-to-the-whole-player.md).
 
 ## Layer 4: Travel and links
 

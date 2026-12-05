@@ -33,6 +33,7 @@ Standards that can't be tested drift apart, with every implementation reading th
   - *Level 2: Verify.* Verify credentials and apply interpretation rules.
   - *Level 3: Issue.* Issue credentials and support revocation.
 - **Interop events** where implementers test against each other and publish results.
+- **Carryfile apps are tested too,** including the whole-you view that every app must offer ([ADR-0011](../docs/decisions/ADR-0011-let-players-always-see-their-whole-carryfile.md)).
 
 ## What "solved enough" looks like (Phase 1)
 
@@ -63,6 +64,7 @@ Standards that can't be tested drift apart, with every implementation reading th
 ## Decisions so far
 
 - [ADR-0009](../docs/decisions/ADR-0009-say-which-license-covers-each-kind-of-file.md): test files and sample assets, including test vectors, are released under CC0 1.0 ([LICENSE-CC0](../LICENSE-CC0)).
+- [ADR-0011](../docs/decisions/ADR-0011-let-players-always-see-their-whole-carryfile.md): every Carryfile app must offer a whole-you view, so conformance tests need to check it.
 
 ## References
 

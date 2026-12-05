@@ -34,7 +34,7 @@ You keep a small document called a **Carryfile**. It points to your identity, yo
 
 Every game keeps its own rules, economy and art style. A pixel-art game draws you in pixels, and a cartoon game draws you as a cartoon. Each game also decides what your history means in its world. Nintendo's amiibo already works this way inside one company: one figure works in many games, and each game decides what it does ([details](docs/prior-art.md#nintendo-amiibo)).
 
-> 📖 **Go deeper:** [How cosmetics could travel](docs/portable-cosmetics.md) · [What should travel between games](docs/portability-matrix.md) · [Why we call it a Carryfile](docs/decisions/ADR-0010-call-the-player-document-a-carryfile.md) · [Design principles](docs/design-principles.md)
+> 📖 **Go deeper:** [How cosmetics could travel](docs/portable-cosmetics.md) · [The whole you, and who sees what](docs/the-whole-you.md) · [What should travel between games](docs/portability-matrix.md) · [Why we call it a Carryfile](docs/decisions/ADR-0010-call-the-player-document-a-carryfile.md) · [Design principles](docs/design-principles.md)
 
 ## Built in layers
 
@@ -108,7 +108,7 @@ The full reading guide is in [docs/README.md](docs/README.md).
 - 🧩 **Propose a problem:** open an issue with the *New problem* template.
 - 🤝 **Already working in this space?** That includes OMI, Khronos, the VRM Consortium, W3C, DIF, the OpenID Foundation, the Metaverse Standards Forum, game studios and platforms. We want to *build on* your work, not compete with it, so please open a discussion.
 
-**Use the IDs.** Every sub-problem has a stable ID (`P-0001` to `P-0030`), and every open question inside a problem doc has its own ID too, for example `P-0008-Q2`. Please use them in issues, pull requests and discussions, so conversations stay linked to the docs. The index is in [problems/README.md](problems/README.md).
+**Use the IDs.** Every sub-problem has a stable ID (`P-0001`, `P-0002` and so on), and every open question inside a problem doc has its own ID too, for example `P-0008-Q2`. Please use them in issues, pull requests and discussions, so conversations stay linked to the docs. The index is in [problems/README.md](problems/README.md).
 
 ## Licenses
 

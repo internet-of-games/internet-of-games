@@ -6,7 +6,7 @@ phase: 1
 status: open
 difficulty: medium
 champion: unassigned
-related: [P-0003, P-0005, P-0013, P-0015, P-0029, P-0031]
+related: [P-0003, P-0005, P-0013, P-0015, P-0029, P-0031, P-0033]
 last_reviewed: 2026-12-04
 ---
 
@@ -37,6 +37,7 @@ Regulators are paying attention too. The European Commission answered the "Stop 
 4. **Offline verification** with cached issuer keys.
 5. **Identifier methods that survive the loss of a host** ([P-0003](P-0003-player-identifier.md)).
 6. **An "end of life" procedure for issuers:** before shutting down, a game publishes its final public keys and freezes its revocation lists, so credentials it issued stay verifiable.
+7. **A view that needs no service.** Players can always see everything their Carryfile holds, from their own files ([ADR-0011](../docs/decisions/ADR-0011-let-players-always-see-their-whole-carryfile.md), [P-0033](P-0033-choosing-what-each-game-sees.md)).
 
 ## What "solved enough" looks like (Phase 1)
 
@@ -62,6 +63,10 @@ Regulators are paying attention too. The European Commission answered the "Stop 
 
 - Design the kill-switch test.
 - Draft the end-of-life procedure.
+
+## Decisions so far
+
+- [ADR-0011](../docs/decisions/ADR-0011-let-players-always-see-their-whole-carryfile.md): players can always see their whole Carryfile from their own files, even after the games and services involved have shut down.
 
 ## References
 

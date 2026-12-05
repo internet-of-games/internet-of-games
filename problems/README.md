@@ -28,6 +28,7 @@ Each problem doc describes one sub-problem of the [mission](../docs/problem-stat
 | [P-0025](P-0025-developer-adoption-cost.md) | Developer adoption cost | cross-cutting | medium | open |
 | [P-0026](P-0026-conformance-and-interop-testing.md) | Conformance and interoperability testing | cross-cutting | medium | open |
 | [P-0030](P-0030-built-for-every-game.md) | Built for every game | cross-cutting | high | open |
+| [P-0033](P-0033-choosing-what-each-game-sees.md) | Choosing what each game sees, and seeing all of it yourself | identity | high | open |
 
 ## Phase 2: travel, rewards and a third team
 
@@ -38,6 +39,7 @@ Each problem doc describes one sub-problem of the [mission](../docs/problem-stat
 | [P-0009](P-0009-cross-style-translation.md) | Cross-style appearance translation | appearance | research | open |
 | [P-0012](P-0012-moderating-imported-identity.md) | Moderating imported names and avatars | appearance | high | open |
 | [P-0031](P-0031-portable-cosmetics.md) | Cosmetics that travel between games and art styles | appearance | high | open |
+| [P-0032](P-0032-reacting-to-the-whole-player.md) | Bios, titles and dialogue that react to the whole player | history | high | open |
 | [P-0017](P-0017-world-handoff.md) | World-to-world handoff | presence | medium | open |
 | [P-0029](P-0029-world-addressing-and-links.md) | World addressing and links | presence | high | open |
 | [P-0019](P-0019-cross-game-entitlements.md) | Cross-game rewards as entitlements | ownership | medium | open |
@@ -50,6 +52,7 @@ Each problem doc describes one sub-problem of the [mission](../docs/problem-stat
 | [P-0018](P-0018-friends-and-presence.md) | Portable friends, blocks and presence | presence | high | open |
 | [P-0021](P-0021-platform-holder-rules.md) | Platform-holder rules | ownership | high | open |
 | [P-0027](P-0027-discovery.md) | Discovery: finding participating games | presence | medium | open |
+| [P-0034](P-0034-ai-helpers-for-players.md) | AI helpers that work for the player | identity | high | open |
 
 ## Research tracks (toward Phase 5)
 

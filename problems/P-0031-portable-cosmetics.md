@@ -6,7 +6,7 @@ phase: 2
 status: open
 difficulty: high
 champion: unassigned
-related: [P-0006, P-0008, P-0009, P-0010, P-0011, P-0012, P-0014, P-0019, P-0021, P-0024]
+related: [P-0006, P-0008, P-0009, P-0010, P-0011, P-0012, P-0014, P-0019, P-0021, P-0024, P-0032, P-0033]
 last_reviewed: 2026-12-04
 ---
 
@@ -102,7 +102,7 @@ These options stack: B builds on A, and C builds on B. Don't pick a winner here.
 From the [threat model](../docs/threat-model.md):
 
 - **T1. Harm that follows players.** A distinctive outfit makes a player easy to recognize in a new game. All options let the player choose what each game sees; options B and C make items more recognizable, so the default should be to share nothing until the player chooses.
-- **T3. Tracking and profiling.** A rare or one-of-a-kind item is a fingerprint, and so are file hashes ([P-0006](P-0006-privacy-unlinkability.md#a-subtle-risk-the-avatar-is-a-fingerprint)). Option A leaks least. Options B and C should share kinds and descriptions rather than serial numbers, and let the player keep a separate wardrobe for each game in private mode. Option D can see every lookup, so it's the worst for privacy.
+- **T3. Tracking and profiling.** A rare or one-of-a-kind item is a fingerprint, and so are file hashes ([P-0006](P-0006-privacy-unlinkability.md#a-subtle-risk-the-avatar-is-a-fingerprint)). Option A leaks least. Options B and C should share kinds and descriptions rather than serial numbers, and let the player keep a separate wardrobe for each game in private mode. Option D can see every lookup, so it's the worst for privacy. Which wardrobe items each game sees is part of the player's sharing choices ([P-0033](P-0033-choosing-what-each-game-sees.md)).
 - **T4. Forged or replayed claims.** Fake receipts for rare items, or one receipt redeemed many times. Every option relies on signatures, issuer allow-lists and redemption records in each game ([P-0019](P-0019-cross-game-entitlements.md)).
 - **T5. Harmful content.** A player-made shirt with a hate symbol, an oversized or malicious file, or a costume copied from a famous character. Options C and D carry files, so they need budgets, validation and moderation ([P-0010](P-0010-avatar-budgets-and-file-safety.md), [P-0012](P-0012-moderating-imported-identity.md)). Options A and B carry no files from outside the game.
 - **T6. Fraud.** Anything tradable attracts fraud. Every option keeps wardrobe items non-tradable.
@@ -111,7 +111,7 @@ From the [threat model](../docs/threat-model.md):
 ## Works for every game?
 
 - **Size:** a one-person game can take option A or B and show a badge or a few common items; a large game can use option C for exact looks.
-- **Genre and body type:** shared slots map onto characters, vehicles, creatures or a player card ([explainer](../docs/portable-cosmetics.md#slots-where-an-item-goes)), and games without characters can always give a nod.
+- **Genre and body type:** shared slots map onto characters, vehicles, creatures or a player card ([explainer](../docs/portable-cosmetics.md#slots-where-an-item-goes)), and games without characters can always give a nod. Nods such as titles and lines of dialogue are where cosmetics meet the player's other accolades ([P-0032](P-0032-reacting-to-the-whole-player.md)).
 - **Platform:** receipts and descriptions are small text files that any platform can read. Files face store rules for items acquired elsewhere ([P-0021](P-0021-platform-holder-rules.md)).
 - **Rating:** every game filters items by its own rating and audience ([P-0007](P-0007-age-and-eligibility.md)).
 - **Connectivity:** receipts verify offline against cached keys, and files are held locally ([P-0024](P-0024-durability-when-services-die.md)).
