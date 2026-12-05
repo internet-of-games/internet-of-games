@@ -6,7 +6,7 @@ phase: 2
 status: open
 difficulty: high
 champion: unassigned
-related: [P-0005, P-0006, P-0012]
+related: [P-0005, P-0006, P-0012, P-0032, P-0033, P-0034]
 last_reviewed: 2026-11-15
 ---
 
@@ -30,6 +30,7 @@ Ratings vary widely, even within one publisher: NBA 2K26 is rated E (Everyone) a
 - **Predicates only:** "over 13", "over 16" or "over 18". Never a birthdate.
 - **Configurable trust:** each game decides which issuers it accepts (government wallets, parents, platforms or other games).
 - **Children shouldn't need government ID.** Guardian-issued signals have to be possible.
+- **Rated reactions and helpers.** Accolades from mature-rated games shouldn't surface in games for children unless a guardian allows it ([P-0032](P-0032-reacting-to-the-whole-player.md)). Guardians may need to see and set a child's sharing choices ([P-0033](P-0033-choosing-what-each-game-sees.md)), and AI helpers have to suit the child's age ([P-0034](P-0034-ai-helpers-for-players.md)).
 - **Rules differ by region.** The signal format has to work everywhere, even though the legal requirements don't match.
 
 ## What "solved enough" looks like (Phase 2)

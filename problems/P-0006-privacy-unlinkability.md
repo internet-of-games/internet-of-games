@@ -6,7 +6,7 @@ phase: 1
 status: open
 difficulty: high
 champion: unassigned
-related: [P-0003, P-0004, P-0007, P-0013, P-0017, P-0018, P-0023, P-0028]
+related: [P-0003, P-0004, P-0007, P-0013, P-0017, P-0018, P-0023, P-0028, P-0031, P-0032, P-0033, P-0034]
 last_reviewed: 2026-11-24
 ---
 
@@ -36,9 +36,11 @@ At the same time, the [vision](../VISION.md) wants a *recognizable* persistent c
 | **Public persona** | The same identifier, name and look everywhere | Streamers, social and roleplay play, being "the same character" |
 | **Private** | A different identifier per game, and only the claims the player chooses | Everyone else, by default |
 
+Within either mode, finer choices, such as which of their other games each game hears about, presets and personas, and a view of everything the player shares, are explored in [P-0033](P-0033-choosing-what-each-game-sees.md).
+
 ## A subtle risk: the avatar is a fingerprint
 
-Even with separate identifiers, **an identical avatar file or hash** in two games could link a player. Mitigations to explore: re-encoding avatars per game, not exposing raw hashes to other players, and letting players use different avatars in private mode.
+Even with separate identifiers, **an identical avatar file or hash** in two games could link a player. Mitigations to explore: re-encoding avatars per game, not exposing raw hashes to other players, and letting players use different avatars in private mode. Rare cosmetic items can link a player the same way ([P-0031](P-0031-portable-cosmetics.md)).
 
 ## Constraints
 
@@ -57,7 +59,7 @@ Even with separate identifiers, **an identical avatar file or hash** in two game
 
 1. **Per-game identifiers derived from one master key**, with proofs of common ownership shown only on request.
 2. **SD-JWT credentials** for selective disclosure in Phase 1, tracking newer unlinkable signature schemes for later.
-3. **A minimal disclosure UI pattern** that the SDK provides, so every game shows consent the same way.
+3. **A minimal disclosure UI pattern** that the SDK provides, so every game shows consent the same way. AI helpers could also explain these choices in plain language ([P-0034](P-0034-ai-helpers-for-players.md)).
 
 ## Threats
 
@@ -73,7 +75,7 @@ Threat IDs refer to the [threat model](../docs/threat-model.md). Public-persona 
 | Linking by avatar file (T3) | An identical file or hash in two games links them (P-0006-Q3) | Re-encode avatars for each game, don't show hashes to other players, and allow a different avatar per mode |
 | Linking by name and behavior (T3) | Display names, play times and habits can still link players | Per-game display names, coarse bands instead of exact numbers in claims ([P-0013](P-0013-portable-claims.md)), and clear warnings |
 | What a claim reveals (T3) | Every claim names its issuer: showing "cleared the final boss in Game A" tells Game B the player plays Game A | Show players what each claim reveals before they share it |
-| Analytics creep (T3) | Games build profiles from imported claims (P-0006-Q4) | Keep only what the game uses, and publish an analytics policy for integrators |
+| Analytics creep (T3) | Games build profiles from imported claims (P-0006-Q4) | Keep only what the game uses, and publish an analytics policy for integrators. Games that react to claims from several games at once raise the same question ([P-0032](P-0032-reacting-to-the-whole-player.md)) |
 
 We can reduce correlation, not eliminate it; the threat model records that as residual risk for T3.
 

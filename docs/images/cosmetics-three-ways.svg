@@ -1,0 +1,110 @@
+<!-- Copyright 2026 The Internet of Games contributors
+     SPDX-License-Identifier: Apache-2.0 -->
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="600" viewBox="0 0 1280 600" role="img" aria-labelledby="t d">
+<title id="t">Three ways an item can travel</title>
+<desc id="d">Three cards. The file, the maker's actual 3D model: keeps the exact look, but doesn't work in every art style and needs the maker's permission; best between games that look alike. The words, a description each game draws from: loses the exact look but works in any art style without permission. The proof, a signed receipt that you earned it: the game you visit grants its own item. Best together.</desc>
+<style>
+  text { font-family: 'Segoe UI', 'Noto Sans', 'Helvetica Neue', Helvetica, Arial, sans-serif; }
+  .tw { animation: tw 4s ease-in-out infinite; }
+  @keyframes tw { 0%, 100% { opacity: .2 } 50% { opacity: 1 } }
+  .flow { stroke-dasharray: 2 14; stroke-linecap: round; animation: flow 1.1s linear infinite; }
+  @keyframes flow { to { stroke-dashoffset: -16 } }
+  .float { animation: float 5s ease-in-out infinite; }
+  @keyframes float { 0%, 100% { transform: translateY(0) } 50% { transform: translateY(-7px) } }
+  .pulse { animation: pulse 2.4s ease-in-out infinite; transform-box: fill-box; transform-origin: center; }
+  @keyframes pulse { 0%, 100% { transform: scale(1); opacity: .9 } 50% { transform: scale(1.08); opacity: 1 } }
+  @media (prefers-reduced-motion: reduce) { * { animation: none !important; } }
+</style>
+<defs>
+  <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+    <stop offset="0" stop-color="#0b1026"/><stop offset=".55" stop-color="#1e1352"/><stop offset="1" stop-color="#3b0f4f"/>
+  </linearGradient>
+  <clipPath id="bg-clip"><rect width="1280" height="600" rx="28"/></clipPath>
+</defs>
+<rect width="1280" height="600" rx="28" fill="url(#bg)"/>
+<g clip-path="url(#bg-clip)">
+<circle cx="364" cy="301" r="2.1" fill="#fff" class="tw" style="animation-duration:3.2s;animation-delay:-1.8s"/>
+<circle cx="106" cy="245" r="2.1" fill="#fff" class="tw" style="animation-duration:3.3s;animation-delay:-0.7s"/>
+<circle cx="333" cy="460" r="0.8" fill="#fff" class="tw" style="animation-duration:4.2s;animation-delay:-3.3s"/>
+<circle cx="638" cy="581" r="1.0" fill="#fff" class="tw" style="animation-duration:5.9s;animation-delay:-5.6s"/>
+<circle cx="726" cy="130" r="0.8" fill="#fff" class="tw" style="animation-duration:4.4s;animation-delay:-4.8s"/>
+<circle cx="1121" cy="558" r="1.0" fill="#fff" class="tw" style="animation-duration:2.6s;animation-delay:-5.2s"/>
+<circle cx="1021" cy="546" r="0.8" fill="#fff" class="tw" style="animation-duration:6.2s;animation-delay:-5.1s"/>
+<circle cx="646" cy="533" r="1.7" fill="#fff" class="tw" style="animation-duration:2.8s;animation-delay:-4.7s"/>
+<circle cx="117" cy="570" r="1.0" fill="#fff" class="tw" style="animation-duration:4.7s;animation-delay:-2.6s"/>
+<circle cx="976" cy="526" r="2.1" fill="#fff" class="tw" style="animation-duration:3.5s;animation-delay:-5.1s"/>
+<circle cx="268" cy="249" r="1.7" fill="#fff" class="tw" style="animation-duration:4.1s;animation-delay:-0.4s"/>
+<circle cx="914" cy="65" r="1.7" fill="#fff" class="tw" style="animation-duration:3.2s;animation-delay:-4.7s"/>
+<circle cx="130" cy="152" r="0.8" fill="#fff" class="tw" style="animation-duration:5.8s;animation-delay:-3.3s"/>
+<circle cx="390" cy="235" r="1.3" fill="#fff" class="tw" style="animation-duration:5.3s;animation-delay:-0.5s"/>
+<circle cx="56" cy="453" r="0.8" fill="#fff" class="tw" style="animation-duration:6.2s;animation-delay:-5.4s"/>
+<circle cx="684" cy="327" r="0.8" fill="#fff" class="tw" style="animation-duration:5.1s;animation-delay:-1.9s"/>
+<circle cx="299" cy="41" r="1.3" fill="#fff" class="tw" style="animation-duration:3.3s;animation-delay:-4.2s"/>
+<circle cx="989" cy="252" r="2.1" fill="#fff" class="tw" style="animation-duration:5.9s;animation-delay:-2.4s"/>
+<circle cx="830" cy="400" r="0.8" fill="#fff" class="tw" style="animation-duration:6.5s;animation-delay:-1.2s"/>
+<circle cx="182" cy="150" r="1.7" fill="#fff" class="tw" style="animation-duration:3.0s;animation-delay:-2.3s"/>
+<circle cx="957" cy="77" r="1.7" fill="#fff" class="tw" style="animation-duration:3.5s;animation-delay:-2.3s"/>
+<circle cx="260" cy="453" r="1.3" fill="#fff" class="tw" style="animation-duration:3.0s;animation-delay:-5.4s"/>
+<circle cx="603" cy="112" r="1.7" fill="#fff" class="tw" style="animation-duration:3.7s;animation-delay:-3.2s"/>
+<circle cx="909" cy="168" r="0.8" fill="#fff" class="tw" style="animation-duration:2.9s;animation-delay:-3.1s"/>
+<circle cx="687" cy="424" r="1.3" fill="#fff" class="tw" style="animation-duration:4.6s;animation-delay:-3.8s"/>
+<circle cx="414" cy="315" r="1.7" fill="#fff" class="tw" style="animation-duration:5.3s;animation-delay:-2.8s"/>
+<circle cx="982" cy="40" r="2.1" fill="#fff" class="tw" style="animation-duration:5.0s;animation-delay:-0.3s"/>
+<circle cx="281" cy="174" r="2.1" fill="#fff" class="tw" style="animation-duration:5.6s;animation-delay:-2.0s"/>
+<circle cx="14" cy="267" r="1.7" fill="#fff" class="tw" style="animation-duration:5.0s;animation-delay:-0.0s"/>
+<circle cx="18" cy="533" r="2.1" fill="#fff" class="tw" style="animation-duration:5.4s;animation-delay:-1.1s"/>
+<circle cx="812" cy="385" r="2.1" fill="#fff" class="tw" style="animation-duration:5.5s;animation-delay:-3.5s"/>
+<circle cx="227" cy="100" r="0.8" fill="#fff" class="tw" style="animation-duration:5.6s;animation-delay:-4.6s"/>
+<circle cx="770" cy="318" r="1.0" fill="#fff" class="tw" style="animation-duration:6.3s;animation-delay:-4.1s"/>
+<circle cx="125" cy="381" r="1.7" fill="#fff" class="tw" style="animation-duration:5.9s;animation-delay:-1.3s"/>
+<circle cx="898" cy="381" r="1.3" fill="#fff" class="tw" style="animation-duration:3.3s;animation-delay:-5.2s"/>
+<circle cx="1050" cy="133" r="0.8" fill="#fff" class="tw" style="animation-duration:4.5s;animation-delay:-1.4s"/>
+<circle cx="1068" cy="424" r="1.0" fill="#fff" class="tw" style="animation-duration:5.5s;animation-delay:-3.0s"/>
+<circle cx="1189" cy="126" r="2.1" fill="#fff" class="tw" style="animation-duration:5.2s;animation-delay:-0.7s"/>
+<circle cx="232" cy="49" r="1.3" fill="#fff" class="tw" style="animation-duration:3.5s;animation-delay:-1.1s"/>
+<circle cx="381" cy="262" r="1.0" fill="#fff" class="tw" style="animation-duration:3.4s;animation-delay:-3.7s"/>
+<circle cx="948" cy="73" r="1.7" fill="#fff" class="tw" style="animation-duration:4.7s;animation-delay:-4.2s"/>
+<circle cx="420" cy="249" r="1.0" fill="#fff" class="tw" style="animation-duration:6.3s;animation-delay:-1.4s"/>
+<circle cx="738" cy="127" r="1.7" fill="#fff" class="tw" style="animation-duration:5.8s;animation-delay:-3.6s"/>
+<circle cx="593" cy="32" r="2.1" fill="#fff" class="tw" style="animation-duration:3.4s;animation-delay:-3.3s"/>
+<circle cx="47" cy="68" r="1.3" fill="#fff" class="tw" style="animation-duration:3.2s;animation-delay:-1.8s"/>
+<rect x="446.5" y="36.5" width="386.9" height="31" rx="15.5" fill="#22d3ee"/><text x="640.0" y="57.4" text-anchor="middle" font-size="15" font-weight="800" letter-spacing="2.2" fill="#1e1b4b">THREE WAYS AN ITEM CAN TRAVEL</text><text x="640.0" y="106" text-anchor="middle" font-size="32" font-weight="900" fill="#ffffff">The file, the words, or the proof</text>
+<rect x="50" y="135" width="370" height="420" rx="24" fill="#0f172a" stroke="#f472b6" stroke-width="3"/>
+<text x="235.0" y="177" text-anchor="middle" font-size="24" font-weight="900" letter-spacing="2" fill="#f472b6">THE FILE</text>
+<text x="235.0" y="205" text-anchor="middle" font-size="17" fill="#c7d2fe">The maker's actual 3D model</text>
+<g transform="translate(235.0 283)"><path d="M-46 -54 H22 L46 -30 V54 H-46Z" fill="#1e293b" stroke="#f472b6" stroke-width="3"/><path d="M22 -54 V-30 H46" fill="none" stroke="#f472b6" stroke-width="3"/><g transform="translate(0 4) scale(.95)"><path d="M-18 0 C-20 -14 -15 -26 -9 -28 C-4 -24 4 -24 9 -28 C15 -26 20 -14 18 0 C8 3 -8 3 -18 0Z" fill="#c98b4a"/><path d="M-9 -26 C-12 -18 -13 -10 -12 -4" stroke="#e0a965" stroke-width="3" fill="none" stroke-linecap="round"/><path d="M0 -24 C-1 -17 -1 -11 0 -7" stroke="#9a6330" stroke-width="2" fill="none" stroke-linecap="round"/><path d="M-18.6 -5 C-8 -2 8 -2 18.6 -5 L18.3 -0.5 C8 2.5 -8 2.5 -18.3 -0.5Z" fill="#fbbf24"/><path d="M-38 -4 C-30 14 30 14 38 -4 C30 2 -30 2 -38 -4Z" fill="#9a6330"/></g><text y="42" text-anchor="middle" font-size="15" font-weight="800" fill="#ffffff">hat.glb</text></g>
+<g transform="translate(90 383)"><circle r="12" fill="#34d399"/><path d="M-5 0 L-1.5 4 L5.5 -4.5" stroke="#1e1b4b" stroke-width="3" fill="none" stroke-linecap="round" stroke-linejoin="round"/></g>
+<text x="114" y="389" font-size="18" font-weight="700" fill="#ffffff">Keeps the exact look</text>
+<g transform="translate(90 427)"><circle r="12" fill="#f87171"/><path d="M-4.5 -4.5 L4.5 4.5 M4.5 -4.5 L-4.5 4.5" stroke="#1e1b4b" stroke-width="3" stroke-linecap="round"/></g>
+<text x="114" y="433" font-size="18" font-weight="700" fill="#ffffff">Works in any art style</text>
+<g transform="translate(90 471)"><circle r="12" fill="#f87171"/><path d="M-4.5 -4.5 L4.5 4.5 M4.5 -4.5 L-4.5 4.5" stroke="#1e1b4b" stroke-width="3" stroke-linecap="round"/></g>
+<text x="114" y="477" font-size="18" font-weight="700" fill="#ffffff">No design copied</text>
+<rect x="68" y="501" width="334" height="38" rx="12" fill="#f472b6" fill-opacity=".16"/>
+<text x="235.0" y="526" text-anchor="middle" font-size="15.5" font-weight="700" fill="#ffffff">Best between games that look alike</text>
+<rect x="445" y="135" width="370" height="420" rx="24" fill="#0f172a" stroke="#22d3ee" stroke-width="3"/>
+<text x="630.0" y="177" text-anchor="middle" font-size="24" font-weight="900" letter-spacing="2" fill="#22d3ee">THE WORDS</text>
+<text x="630.0" y="205" text-anchor="middle" font-size="17" fill="#c7d2fe">A description each game draws from</text>
+<g transform="translate(630.0 283)"><path d="M-120 -30 H96 L124 0 L96 30 H-120Z" fill="#164e63" stroke="#22d3ee" stroke-width="3"/><circle cx="100" cy="0" r="5" fill="#22d3ee"/><text x="-108" y="-4" font-size="15" font-weight="800" fill="#ffffff">head · cowboy hat</text><text x="-108" y="18" font-size="15" fill="#a5f3fc">tan, gold band</text></g>
+<g transform="translate(485 383)"><circle r="12" fill="#f87171"/><path d="M-4.5 -4.5 L4.5 4.5 M4.5 -4.5 L-4.5 4.5" stroke="#1e1b4b" stroke-width="3" stroke-linecap="round"/></g>
+<text x="509" y="389" font-size="18" font-weight="700" fill="#ffffff">Keeps the exact look</text>
+<g transform="translate(485 427)"><circle r="12" fill="#34d399"/><path d="M-5 0 L-1.5 4 L5.5 -4.5" stroke="#1e1b4b" stroke-width="3" fill="none" stroke-linecap="round" stroke-linejoin="round"/></g>
+<text x="509" y="433" font-size="18" font-weight="700" fill="#ffffff">Works in any art style</text>
+<g transform="translate(485 471)"><circle r="12" fill="#34d399"/><path d="M-5 0 L-1.5 4 L5.5 -4.5" stroke="#1e1b4b" stroke-width="3" fill="none" stroke-linecap="round" stroke-linejoin="round"/></g>
+<text x="509" y="477" font-size="18" font-weight="700" fill="#ffffff">No design copied</text>
+<rect x="463" y="501" width="334" height="38" rx="12" fill="#22d3ee" fill-opacity=".16"/>
+<text x="630.0" y="526" text-anchor="middle" font-size="15.5" font-weight="700" fill="#ffffff">Works in any art style, any engine</text>
+<rect x="840" y="135" width="370" height="420" rx="24" fill="#0f172a" stroke="#fbbf24" stroke-width="3"/>
+<text x="1025.0" y="177" text-anchor="middle" font-size="24" font-weight="900" letter-spacing="2" fill="#fbbf24">THE PROOF</text>
+<text x="1025.0" y="205" text-anchor="middle" font-size="17" fill="#c7d2fe">A signed receipt that you earned it</text>
+<g transform="translate(1025.0 283)"><rect x="-80" y="-48" width="160" height="96" rx="10" fill="#fef3c7"/><text x="-62" y="-16" font-size="15" font-weight="900" fill="#1e1b4b">RECEIPT</text><path d="M-62 2 H40 M-62 18 H20" stroke="#a16207" stroke-width="3" stroke-linecap="round"/><g transform="translate(54 24)"><circle r="20" fill="#dc2626"/><circle r="13" fill="none" stroke="#fecaca" stroke-width="2"/><path d="M-12 16 L-18 34 L-8 28 L-2 36 L0 18Z M12 16 L18 34 L8 28 L2 36 L0 18Z" fill="#dc2626"/></g></g>
+<g transform="translate(880 383)"><circle r="12" fill="#f87171"/><path d="M-4.5 -4.5 L4.5 4.5 M4.5 -4.5 L-4.5 4.5" stroke="#1e1b4b" stroke-width="3" stroke-linecap="round"/></g>
+<text x="904" y="389" font-size="18" font-weight="700" fill="#ffffff">Keeps the exact look</text>
+<g transform="translate(880 427)"><circle r="12" fill="#34d399"/><path d="M-5 0 L-1.5 4 L5.5 -4.5" stroke="#1e1b4b" stroke-width="3" fill="none" stroke-linecap="round" stroke-linejoin="round"/></g>
+<text x="904" y="433" font-size="18" font-weight="700" fill="#ffffff">Works in any art style</text>
+<g transform="translate(880 471)"><circle r="12" fill="#34d399"/><path d="M-5 0 L-1.5 4 L5.5 -4.5" stroke="#1e1b4b" stroke-width="3" fill="none" stroke-linecap="round" stroke-linejoin="round"/></g>
+<text x="904" y="477" font-size="18" font-weight="700" fill="#ffffff">No design copied</text>
+<rect x="858" y="501" width="334" height="38" rx="12" fill="#fbbf24" fill-opacity=".16"/>
+<text x="1025.0" y="526" text-anchor="middle" font-size="15.5" font-weight="700" fill="#ffffff">The game you visit grants its own item</text>
+<text x="640.0" y="582" text-anchor="middle" font-size="18" font-weight="700" fill="#c7d2fe">Best together: <tspan fill="#fbbf24">the proof</tspan> makes it trustworthy, <tspan fill="#22d3ee">the words</tspan> say what it is, <tspan fill="#f472b6">the file</tspan> shows it exactly where allowed.</text>
+</g>
+</svg>

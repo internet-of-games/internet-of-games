@@ -6,7 +6,7 @@ phase: 2
 status: open
 difficulty: research
 champion: unassigned
-related: [P-0008, P-0011]
+related: [P-0008, P-0011, P-0031]
 last_reviewed: 2026-11-15
 ---
 
@@ -33,7 +33,7 @@ A small, optional, style-independent description that the player controls. For e
 - skin tone from a palette
 - hair style category and hair color
 - eye color, facial hair
-- signature colors and signature accessories
+- signature colors and signature accessories, which could also describe cosmetics the player has earned ([P-0031](P-0031-portable-cosmetics.md))
 - mobility aids (wheelchair, prosthetics) and other features the player wants represented
 
 Each game maps these traits onto its own art assets. The player can review the result ("Is this you?") and adjust it.

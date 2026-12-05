@@ -6,7 +6,7 @@ phase: 1
 status: open
 difficulty: medium
 champion: unassigned
-related: [P-0013, P-0015, P-0019, P-0022]
+related: [P-0013, P-0015, P-0019, P-0022, P-0031, P-0032]
 last_reviewed: 2026-11-15
 ---
 
@@ -37,6 +37,8 @@ Optionally, issuers could publish hints such as difficulty or rarity ("3% of pla
 
 A fuller sketch, comparing fixed-shape rules with a general expression language and including offers and examples, is in a [spike](../docs/spikes/2026-11-24-claim-interpretation-rules.md).
 
+Imported cosmetics are a common case: a game might grant its own hat for a foreign hat, or only a title. The fallback ladder in [P-0031](P-0031-portable-cosmetics.md) describes the choices a receiving game has.
+
 ## Constraints
 
 - **The receiving game always decides.** Nothing is obligatory.
@@ -53,7 +55,7 @@ A fuller sketch, comparing fixed-shape rules with a general expression language 
 
 1. **Per-game rule files**, with matching by issuer and category.
 2. **Shared categories** ([P-0013](P-0013-portable-claims.md)-Q2), so that "any final-boss clear from any trusted issuer" rules are possible.
-3. **Narrative templates**, so characters can mention what you did elsewhere ("I heard you took down the Warden in Game A").
+3. **Narrative templates**, so characters can mention what you did elsewhere ("I heard you took down the Warden in Game A"). Reacting to claims from several games at once, with shared tags or AI-written lines, is explored in [P-0032](P-0032-reacting-to-the-whole-player.md).
 
 ## Open questions
 

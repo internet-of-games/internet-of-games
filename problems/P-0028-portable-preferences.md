@@ -6,7 +6,7 @@ phase: 2
 status: open
 difficulty: low
 champion: unassigned
-related: [P-0002, P-0006]
+related: [P-0002, P-0006, P-0033]
 last_reviewed: 2026-11-15
 ---
 
@@ -40,7 +40,7 @@ Each game maps these onto its own settings and ignores anything it doesn't suppo
 
 ## Constraints
 
-- **Sensitive data.** Accessibility preferences can reveal health information, so they're **never shared by default**, are disclosed per game with consent, and are kept on the device where possible ([P-0006](P-0006-privacy-unlinkability.md)).
+- **Sensitive data.** Accessibility preferences can reveal health information, so they're **never shared by default**, are disclosed per game with consent, and are kept on the device where possible ([P-0006](P-0006-privacy-unlinkability.md)). The same choices for each game that cover accolades and cosmetics cover preferences too ([P-0033](P-0033-choosing-what-each-game-sees.md)).
 - **Advisory, not binding.** A game applies them as defaults the player can change.
 - **Developed with accessibility experts and disabled players.**
 

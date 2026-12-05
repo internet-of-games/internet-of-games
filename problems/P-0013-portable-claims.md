@@ -6,7 +6,7 @@ phase: 1
 status: open
 difficulty: medium
 champion: unassigned
-related: [P-0006, P-0014, P-0015, P-0022, P-0024]
+related: [P-0006, P-0014, P-0015, P-0022, P-0024, P-0032, P-0033]
 last_reviewed: 2026-11-24
 ---
 
@@ -30,7 +30,7 @@ This is the core of "meaningful continuity" in the [problem statement](../docs/p
 - **Issuer:** the game's identifier (for example a `did:web` on the studio's domain)
 - **Subject:** the player's identifier for that game (which may be pairwise, see [P-0006](P-0006-privacy-unlinkability.md))
 - **Achievement:** an ID, a localizable name and description, a criteria description and an optional image
-- **Category (optional):** from a small shared list, such as "completed main story", "reached max level" or "won a season"
+- **Category (optional):** from a small shared list, such as "completed main story", "reached max level" or "won a season". Short shared tags could sit alongside it, so games can react to accolades from games they don't know ([P-0032](P-0032-reacting-to-the-whole-player.md))
 - **Bands, not exact numbers:** "top 10%" rather than "rank 4,512"
 - **Issued and valid dates; status-list entry** for revocation ([P-0015](P-0015-issuer-trust-revocation.md))
 
@@ -38,7 +38,7 @@ This is the core of "meaningful continuity" in the [problem statement](../docs/p
 
 - **Verification works offline** with cached issuer keys.
 - **Small:** fits comfortably in a QR code or a deep link where possible.
-- **Selective disclosure:** the player chooses which credentials to show ([P-0006](P-0006-privacy-unlinkability.md)).
+- **Selective disclosure:** the player chooses which credentials to show ([P-0006](P-0006-privacy-unlinkability.md)), using the controls explored in [P-0033](P-0033-choosing-what-each-game-sees.md).
 - **No personal data** beyond what the claim needs.
 - **Localizable** names and descriptions.
 

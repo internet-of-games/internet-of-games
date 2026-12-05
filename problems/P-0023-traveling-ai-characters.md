@@ -6,7 +6,7 @@ phase: research
 status: open
 difficulty: research
 champion: unassigned
-related: [P-0006, P-0011, P-0022]
+related: [P-0006, P-0011, P-0022, P-0032, P-0034]
 last_reviewed: 2026-11-15
 ---
 
@@ -33,6 +33,8 @@ The [vision](../VISION.md) imagines worlds that remember what players do. A comp
 
 - A **companion profile** held by the player: a persona description, appearance (as for player avatars) and **memory summaries** stored as player-held claims. Never raw chat logs by default.
 - Each game runs the companion with **its own** model and **its own** content rules, using the profile as guidance. That's the same "the receiving game decides" principle used everywhere else.
+
+Two nearby problems are different. Characters that react to a player's accolades from other games are explored in [P-0032](P-0032-reacting-to-the-whole-player.md), and AI helpers that work for the player, outside any game, are in [P-0034](P-0034-ai-helpers-for-players.md).
 
 ## Research questions
 

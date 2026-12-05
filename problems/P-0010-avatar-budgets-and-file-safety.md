@@ -6,7 +6,7 @@ phase: 1
 status: open
 difficulty: medium
 champion: unassigned
-related: [P-0008, P-0012, P-0026]
+related: [P-0008, P-0012, P-0026, P-0031]
 last_reviewed: 2026-11-24
 ---
 
@@ -20,6 +20,7 @@ last_reviewed: 2026-11-24
 - **Performance.** A single extremely detailed avatar can drag down everyone's frame rate in a shared scene. Social VR platforms rank avatars by performance for exactly this reason ([VRChat performance ranking](https://creators.vrchat.com/avatars/avatar-performance-ranking-system/)).
 - **Behavior.** Khronos has ratified glTF interactivity (`KHR_interactivity`), which lets 3D files carry behavior graphs ([Khronos extension registry](https://github.com/KhronosGroup/glTF/blob/main/extensions/README.md)). An imported avatar could *do* things, not just look like something.
 - **Size and composition.** The draft glTF 2.1 adds a 64-bit binary container without the old size ceiling, and lets one file pull in others ([Khronos](https://www.khronos.org/events/gltf-2.1-town-hall)). Budgets can't rely on format limits, and validators have to decide what to do with files that reference other files.
+- **More than avatars.** Cosmetic items that travel between games are imported files too, and need the same budgets and checks ([P-0031](P-0031-portable-cosmetics.md)).
 
 ## What exists today
 

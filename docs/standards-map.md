@@ -36,7 +36,7 @@ The **Fit** column is our current thinking, not a decision. Decisions happen in 
 | [SD-JWT, RFC 9901](https://www.rfc-editor.org/rfc/rfc9901.html) | IETF | Standards Track RFC | Selective disclosure: show one claim without the others ([P-0006](../problems/P-0006-privacy-unlinkability.md)) |
 | [SD-JWT-based Verifiable Credentials](https://datatracker.ietf.org/doc/draft-ietf-oauth-sd-jwt-vc/) | IETF OAuth WG | Internet-Draft under IESG evaluation, with enough ballot positions to pass (revision 27, 16 November 2026) | A simpler JSON format for credentials. A possible alternative to the JSON-LD form |
 | [OpenID for Verifiable Credential Issuance 1.0](https://openid.net/specs/openid-4-verifiable-credential-issuance-1_0.html) | OpenID Foundation | Final, 16 September 2025 | How a game issues a credential into a player's Carryfile |
-| [Open Badges 3.0](https://www.imsglobal.org/spec/ob/v3p0) | 1EdTech | Standard built on Verifiable Credentials 2.0; document revised June 2026 | Already defines `AchievementCredential`, with issuer, criteria, image and evidence. The closest existing "achievement" vocabulary. Designed for education, so it needs a gaming profile |
+| [Open Badges 3.0](https://www.imsglobal.org/spec/ob/v3p0) | 1EdTech | Standard built on Verifiable Credentials 2.0; document revised June 2026 | Already defines `AchievementCredential`, with issuer, criteria, image and evidence. The closest existing "achievement" vocabulary. Designed for education, so it needs a gaming profile. Its optional `tag` field could carry shared tags that let games react to accolades ([P-0032](../problems/P-0032-reacting-to-the-whole-player.md)) |
 
 ## Appearance: what does this player look like?
 
@@ -48,6 +48,7 @@ The **Fit** column is our current thinking, not a decision. Decisions happen in 
 | Khronos character and avatar extensions | Khronos 3D Formats Working Group, with the VRM Consortium | In development. A Character and Avatar group formed in October 2025, and its first extensions (spring bones, toon shading, marking a model as a character) were planned for review in late 2026 ([slides](https://www.khronos.org/assets/uploads/developers/presentations/glTF_2_1_and_Beyond_-_SIGGRAPH_Jul26.pdf)) | Track it closely. Long term, our baseline should follow these |
 | Interoperable Characters/Avatars Working Group | [Metaverse Standards Forum](https://metaverse-standards.org/domain-groups/interoperable-characters-avatars/) | Chartered in August 2023. Listed deliverables include an avatar translation framework, test assets and a validation tool | Coordinate with them; we should reuse their test assets rather than duplicate them |
 | MPEG Avatar Representation Format | ISO/IEC MPEG | Presented to the Forum as a framework for avatar storage and exchange ([event](https://metaverse-standards.org/event/special-sdo-session-avatar-standards-communication/)) | Watch |
+| [KHR_materials_variants](https://github.com/KhronosGroup/glTF/blob/main/extensions/2.0/Khronos/KHR_materials_variants/README.md) | Khronos | Ratified glTF 2.0 extension (status read on 2026-12-04) | Stores several sets of materials for the same geometry, such as color versions of one item. Useful for cosmetic colorways, but it can't change shapes or art styles ([P-0031](../problems/P-0031-portable-cosmetics.md)) |
 | OpenUSD | Alliance for OpenUSD | Widely used for authoring | Mainly a content-creation format; glTF is the delivery format for games |
 
 ## World behavior (adjacent to our scope)
@@ -80,6 +81,13 @@ The **Fit** column is our current thinking, not a decision. Decisions happen in 
 |---|---|---|---|
 | [Web of Worlds](https://webofworlds.github.io/) | Metaverse Standards Forum, Spatial Computing Working Group | A whitepaper (March 2026), a draft API and early implementations ([whitepaper](https://webofworlds.github.io/initial_MSF_Whitepaper/gen/MSF-3DWebInterop_WoWWhitepaper.pdf); [API](https://webofworlds.github.io/WoWAPI)) | Linked 3D worlds with a URI each, portals and "metaverse bookmarks", plus a portable User Manifest (identity, avatar, preferences and assets) built on DIDs, Verifiable Credentials and wallets. It's general-purpose, not specific to games. The closest effort to our whole stack ([comparison](spikes/2026-11-24-web-of-worlds-user-manifest.md)) |
 
+## Player control and helpers
+
+| Standard | Steward | Status | Fit |
+|---|---|---|---|
+| [ISO/IEC TS 27560:2023](https://www.iso.org/standard/80392.html) | ISO and IEC | Published technical specification, August 2023 (read 4 December 2026) | An open, extensible structure for records of consent and consent receipts. A starting point for the record of what each game was shown ([P-0033](../problems/P-0033-choosing-what-each-game-sees.md)) |
+| [Model Context Protocol (MCP)](https://www.linuxfoundation.org/press/linux-foundation-announces-the-formation-of-the-agentic-ai-foundation) | Agentic AI Foundation (Linux Foundation) | Open protocol; a founding project of the foundation since December 2025 (read 4 December 2026) | Connects AI models to tools and data. A candidate interface for AI helpers that work for the player ([P-0034](../problems/P-0034-ai-helpers-for-players.md)) |
+
 ## Who to work with
 
 How to take part in each of these groups, and on what terms, is in [Working with upstream groups](upstream.md).
@@ -103,3 +111,7 @@ How to take part in each of these groups, and on what terms, is in [Working with
 4. **A shared avatar safety and budget profile** that works across engines ([P-0010](../problems/P-0010-avatar-budgets-and-file-safety.md)).
 5. **Conventions for interpreting foreign claims** ([P-0014](../problems/P-0014-claim-interpretation.md)).
 6. **Engine-native libraries.** DID and credential tooling exists mostly for web and server languages, not for GDScript, Unity C# or Unreal C++ ([P-0025](../problems/P-0025-developer-adoption-cost.md)).
+7. **A shared vocabulary of cosmetic slots and item kinds,** so that a hat earned in one game means something in any other ([P-0031](../problems/P-0031-portable-cosmetics.md)).
+8. **A shared list of tags for accolades,** so that games can react to accolades from games they've never heard of ([P-0032](../problems/P-0032-reacting-to-the-whole-player.md)).
+9. **A format for the sharing record,** so the record of what each game was shown survives a move to another Carryfile app ([P-0033](../problems/P-0033-choosing-what-each-game-sees.md)).
+10. **A standard interface for AI helpers,** with reading kept apart from changing ([P-0034](../problems/P-0034-ai-helpers-for-players.md)).

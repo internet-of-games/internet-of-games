@@ -29,7 +29,7 @@ Their participation would help, but the standard must not be shaped around a sin
 These include creatures, vehicles, abstract shapes and characters that are a team rather than one person. VRM assumes a humanoid. Is "humanoid only" acceptable for Phase 1?
 
 **OQ-7: One player, many characters?**
-Should a Carryfile hold several characters (personas), each with its own name, look and history? How does that interact with privacy ([P-0006](../problems/P-0006-privacy-unlinkability.md))?
+Should a Carryfile hold several characters (personas), each with its own name, look and history? How does that interact with privacy ([P-0006](../problems/P-0006-privacy-unlinkability.md))? [P-0033](../problems/P-0033-choosing-what-each-game-sees.md) explores personas as saved sets of sharing choices, each possibly with its own identifier.
 
 **OQ-8: What should the first demo games be?**
 They need to be small, different enough to prove the point, and fun enough to show people. Candidates include:
