@@ -45,6 +45,8 @@ Imported cosmetics are a common case: a game might grant its own hat for a forei
 - **By default, effects are cosmetic, social or narrative**, not gameplay power (to keep things fair; see [why-not-yet §5](../docs/why-not-yet.md#5-game-design-doesnt-transfer)).
 - **The player chooses which claims to present** ([P-0006](P-0006-privacy-unlinkability.md)).
 
+The default about gameplay power has hard cases. Picture a player who rose from janitor to head custodian in a management game. In another game they play a worker ant whose jobs include cleaning tunnels and tending eggs. A small head start at cleaning would feel earned, and in a single-player game it takes nothing from anyone else. In a competitive game the same boost is an unfair edge, and a reason to fake or cheat for the claim ([T4](../docs/threat-model.md#t4-forged-replayed-or-cheated-claims)). See P-0014-Q5.
+
 ## What "solved enough" looks like (Phase 1)
 
 - [ ] A simple, declarative rule format (JSON) plus an SDK helper
@@ -63,6 +65,7 @@ Imported cosmetics are a common case: a game might grant its own hat for a forei
 - **P-0014-Q2:** How could non-player characters reference foreign achievements naturally, and in many languages?
 - **P-0014-Q3:** Should players be able to hide a claim *after* presenting it?
 - **P-0014-Q4:** Do we need a shared category vocabulary in Phase 1, or only issuer-specific rules?
+- **P-0014-Q5:** Are gameplay effects ever fair, and under which limits: single-player play only, small capped boosts, or a player opt-in? Should the [rule format](../docs/spikes/2026-11-24-claim-interpretation-rules.md) give them their own effect kind, so they show up openly instead of under `other`?
 
 ## Champion brief
 
