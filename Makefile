@@ -1,9 +1,9 @@
 # Copyright 2026 The Internet of Games contributors
 # SPDX-License-Identifier: Apache-2.0
 #
-# Run `make help` to list targets. Everything uses Python 3 with no extra packages.
+# Run `make help` to list targets. The docs tools use Python 3 and v0 uses Node 20 or later, with no extra packages.
 
-.PHONY: help check test next work questions index external overlap
+.PHONY: help check test test-godot next work questions index external overlap
 
 help: ## Show available targets
 	@grep -E '^[a-z-]+:.*## ' $(MAKEFILE_LIST) | sed -E 's/:.*## /\t/'
@@ -11,8 +11,12 @@ help: ## Show available targets
 check: ## Validate links, IDs, front matter, indexes, quotation lengths and the secrets scan (run before every commit)
 	python3 tools/docs.py check
 
-test: ## Run the checker's unit tests
+test: ## Run the checker's unit tests and the v0 JavaScript tests
 	python3 -m unittest discover -s tools -p 'test_*.py'
+	node --test v0/js/test/*.test.mjs
+
+test-godot: ## Run the v0 Godot library against the shared test files: make test-godot GODOT=/path/to/godot
+	"$(or $(GODOT),godot)" --headless --quit-after 1000 --path v0/godot --script test_vectors.gd
 
 next: ## Show the next free problem and decision IDs
 	python3 tools/docs.py next

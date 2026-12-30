@@ -140,6 +140,7 @@ Threat IDs refer to the [threat model](../docs/threat-model.md).
 ## Decisions so far
 
 - [ADR-0011](../docs/decisions/ADR-0011-let-players-always-see-their-whole-carryfile.md): players can always see their whole Carryfile, and what each game was shown, outside any game.
+- [ADR-0013](../docs/decisions/ADR-0013-let-a-carryfile-app-hold-the-players-file.md): a Carryfile app on the player's device holds the file, asks for each game's permission and shows the whole-you view.
 
 ## References
 

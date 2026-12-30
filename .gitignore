@@ -2,6 +2,11 @@
 __pycache__/
 *.pyc
 
+# Godot's cache, and the practice app's files (they hold keys)
+.godot/
+*.gd.uid
+practice*.json
+
 # Editors and operating systems
 .DS_Store
 *.swp

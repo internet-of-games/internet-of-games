@@ -65,7 +65,8 @@ The default about gameplay power has hard cases. Picture a player who rose from 
 - **P-0014-Q2:** How could non-player characters reference foreign achievements naturally, and in many languages?
 - **P-0014-Q3:** Should players be able to hide a claim *after* presenting it?
 - **P-0014-Q4:** Do we need a shared category vocabulary in Phase 1, or only issuer-specific rules?
-- **P-0014-Q5:** Are gameplay effects ever fair, and under which limits: single-player play only, small capped boosts, or a player opt-in? Should the [rule format](../docs/spikes/2026-11-24-claim-interpretation-rules.md) give them their own effect kind, so they show up openly instead of under `other`?
+- **P-0014-Q5:** Are gameplay effects ever fair, and under which limits: single-player play only, small capped boosts, or a player opt-in? Should the [rule format](../docs/spikes/2026-11-24-claim-interpretation-rules.md) give them their own effect kind, so they show up openly instead of under `other`? The experimental [v0](../v0/formats.md#boosts) tries all of these limits together: a `boost` kind for single-player games only, capped at 10%, that the player can switch off and that first-time players can earn inside the game.
+- **P-0014-Q6:** A player's history keeps growing for as long as they play. How can recognition across games keep someone with ten years of play building, instead of reaching the end, while someone arriving for the first time gets a fair and welcoming start? Should there be any measure that spans games at all? The experimental v0 tries [marks](../v0/formats.md#marks-progress-that-never-tops-out), which have no highest value and get twice as hard each time.
 
 ## Champion brief
 

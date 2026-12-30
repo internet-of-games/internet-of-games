@@ -2,7 +2,7 @@
 
 | GitHub | Role | Areas | Affiliation disclosure |
 |---|---|---|---|
-| [@acterra12](https://github.com/acterra12) | Founder, lead maintainer (Phase 0) | All | None relevant |
+| [@acterra12](https://github.com/acterra12) | Founder, lead maintainer (Phase 0) | All | Makes Ballpark Empire, the first game to try [v0](v0/README.md) ([ADR-0012](docs/decisions/ADR-0012-try-an-experimental-v0-in-real-games-first.md)) |
 
 ## Contacting maintainers
 

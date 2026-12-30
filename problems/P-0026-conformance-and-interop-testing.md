@@ -65,6 +65,7 @@ Standards that can't be tested drift apart, with every implementation reading th
 
 - [ADR-0009](../docs/decisions/ADR-0009-say-which-license-covers-each-kind-of-file.md): test files and sample assets, including test vectors, are released under CC0 1.0 ([LICENSE-CC0](../LICENSE-CC0)).
 - [ADR-0011](../docs/decisions/ADR-0011-let-players-always-see-their-whole-carryfile.md): every Carryfile app must offer a whole-you view, so conformance tests need to check it.
+- [ADR-0012](../docs/decisions/ADR-0012-try-an-experimental-v0-in-real-games-first.md): the experimental v0 comes with shared test files that every library must judge the same way.
 
 ## References
 

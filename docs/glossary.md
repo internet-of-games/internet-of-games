@@ -14,6 +14,8 @@
 
 **Cage (clothing).** An extra mesh that tells a garment how to stretch over a body (the inner cage) and how other layers fit over it (the outer cage). Roblox's layered clothing works this way. See [P-0031](../problems/P-0031-portable-cosmetics.md).
 
+**Card.** What a player's Carryfile app shows one game at one moment: perhaps a name, a look and some claims, signed for that game only. Games see cards, never the whole Carryfile ([v0](../v0/formats.md#card)).
+
 **Carryfile.** The small portable document at the center of this project. It references the player's identifier, avatar files, credentials and preferences, and the player carries it from game to game. Software that keeps it for the player is a "Carryfile app" ([ADR-0010](decisions/ADR-0010-call-the-player-document-a-carryfile.md)).
 
 **Champion.** A contributor who takes responsibility for moving a problem doc forward: gathering evidence, proposing directions and running discussions.
@@ -36,6 +38,8 @@
 
 **Fallback ladder.** The order in which a receiving game decides how to show an imported cosmetic: the maker's file, a style version, its own version, a nod such as a badge, or nothing. See [portable cosmetics](portable-cosmetics.md#how-a-game-decides-what-to-show).
 
+**Game manifest.** A small public file that says who a game is and which keys it signs with. Games ship the manifests of the games they trust ([v0](../v0/formats.md#game-manifest)).
+
 **glTF.** A royalty-free 3D asset format from Khronos, sometimes called "the JPEG of 3D". Also standardized as ISO/IEC 12113:2022.
 
 **Holder.** The party holding credentials; in this project, the player or their Carryfile app.
@@ -45,6 +49,8 @@
 **Interpreter / interpretation.** A receiving game's local decision about what a verified foreign claim *means*. See [P-0014](../problems/P-0014-claim-interpretation.md).
 
 **Issuer.** A party that signs a credential, for example the game where an achievement was earned.
+
+**Mark.** In the experimental v0, how far a player got with something, as a whole number with no highest value. Each mark takes twice as much as the one before ([v0](../v0/formats.md#marks-progress-that-never-tops-out)).
 
 **OpenID4VP / OpenID4VCI.** OpenID Foundation protocols for presenting and issuing verifiable credentials. Both reached Final in 2025.
 

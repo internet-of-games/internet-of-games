@@ -1,0 +1,41 @@
+{
+ "note": "Synthetic test data, CC0. For testing that your engine can sign: the private key is public on purpose.",
+ "game": "https://ballpark.example/game",
+ "kid": "k2",
+ "key": {
+  "kty": "EC",
+  "crv": "P-256",
+  "x": "FJge6Ax4BHYrnDUQmBSajxilJaqFjf17-tPRuWeKS3g",
+  "y": "YhK7szB8XuHFxo-RgaDxm4Hjw5NN-2uMqXYeKpccsRs",
+  "d": "VJG6TMN_swvW1a0fBN9totOLsde0lnzR7xuMonubE68"
+ },
+ "holder": {
+  "kty": "EC",
+  "crv": "P-256",
+  "x": "8Jn_Y1qu9h70eF71ORsLNHzh8ItFBmh9DVfXIndsuUw",
+  "y": "MmXc9Fd9ha_acIrUTnSlxNoRDMQK5-0M2rmdo7p8a5k"
+ },
+ "holder_key": {
+  "kty": "EC",
+  "crv": "P-256",
+  "x": "8Jn_Y1qu9h70eF71ORsLNHzh8ItFBmh9DVfXIndsuUw",
+  "y": "MmXc9Fd9ha_acIrUTnSlxNoRDMQK5-0M2rmdo7p8a5k",
+  "d": "IbsXHJxkpgbqJvGJt8smSGNzn2CVTYgC6SIe-zPK9Z0"
+ },
+ "claim": {
+  "id": "head-of-facilities",
+  "category": "mastered-a-role",
+  "tags": [
+   "caretaker",
+   "leader"
+  ],
+  "name": {
+   "en": "Head of facilities"
+  },
+  "about": {
+   "en": "Rose from janitor to running the building"
+  },
+  "mark": 5
+ },
+ "now": 1798761600
+}

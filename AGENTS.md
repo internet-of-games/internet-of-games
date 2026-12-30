@@ -4,7 +4,7 @@ Instructions for AI agents, and for the people working with them, in this reposi
 
 ## What this repository is
 
-The Internet of Games is an open community designing a **universal, open standard for a connected gaming world**: one identity, appearance, possessions and history across every game, and worlds that link to each other. The project is in **Phase 0**, so this repository holds research and design documents, not code. Specifications, SDKs and demo games come in later phases ([ROADMAP.md](ROADMAP.md)).
+The Internet of Games is an open community designing a **universal, open standard for a connected gaming world**: one identity, appearance, possessions and history across every game, and worlds that link to each other. The project is in **Phase 0**, so this repository holds research and design documents, plus one experiment in code ([v0/](v0/README.md)). Specifications, SDKs and demo games come in later phases ([ROADMAP.md](ROADMAP.md)).
 
 ## Map
 
@@ -16,6 +16,7 @@ The Internet of Games is an open community designing a **universal, open standar
 | `problems/P-NNNN-*.md` | One numbered problem per file. These are open explorations: options, trade-offs and open questions |
 | `docs/decisions/ADR-NNNN-*.md` | Decision records: what we decided and why |
 | `docs/spikes/YYYY-MM-DD-*.md` | Time-boxed investigations and their findings |
+| `v0/` | An experimental version for real games to try: formats, a guide, a library for JavaScript and one for Godot, and shared test files. Not a specification |
 | `skills/` | Step-by-step guides for agents (linked from `.claude/skills` and `.cursor/skills`) |
 | `tools/docs.py` | The docs checker and helpers (standard-library Python only) |
 | `.claude/agents/` | Review agents for Claude Code: `source-verifier` checks claims against their sources, and `rights-reviewer` checks a change for copying and credit |
@@ -53,7 +54,8 @@ The Internet of Games is an open community designing a **universal, open standar
 | Command | What it does |
 |---|---|
 | `make check` | Checks links and anchors, front matter, IDs, two-way `related` links, both indexes, review dates and quotation lengths, and scans for secrets and personal data |
-| `make test` | Runs the checker's unit tests |
+| `make test` | Runs the checker's unit tests and the v0 JavaScript tests (Node 20 or later) |
+| `make test-godot GODOT=path` | Runs the v0 Godot library against the shared test files |
 | `make next` | Prints the next free `P-` and `ADR-` IDs |
 | `make work` | Lists problems with no champion, in roadmap order |
 | `make questions` | Lists every open question with its ID |
@@ -74,5 +76,6 @@ The Internet of Games is an open community designing a **universal, open standar
 | Choosing what to work on | [skills/next-work](skills/next-work/SKILL.md) |
 | Anything touching security, privacy or safety | [docs/threat-model.md](docs/threat-model.md) |
 | Understanding the architecture | [docs/layer-model.md](docs/layer-model.md), [docs/design-principles.md](docs/design-principles.md), [docs/portability-matrix.md](docs/portability-matrix.md) |
+| Adding v0 to a game, or changing v0 | [v0/guide.md](v0/guide.md), [v0/formats.md](v0/formats.md) |
 | Legal, licensing or rights questions | [docs/legal-and-policy.md](docs/legal-and-policy.md), [docs/sourcing-and-originality.md](docs/sourcing-and-originality.md), [TRADEMARKS.md](TRADEMARKS.md) |
 | Commit messages, pull requests and issues | [COMMITS.md](COMMITS.md), [CONTRIBUTING.md](CONTRIBUTING.md), [skills/writing-descriptions](skills/writing-descriptions/SKILL.md) |
