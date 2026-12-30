@@ -79,6 +79,7 @@ A [comparison of the formats](../docs/spikes/2026-11-24-credential-formats.md), 
 
 - [ADR-0004](../docs/decisions/ADR-0004-compose-existing-open-standards.md): we build on existing credential standards rather than a new format.
 - [ADR-0008](../docs/decisions/ADR-0008-continuity-as-signed-claims-not-state.md): continuity travels as signed claims that receiving games interpret, not as transferred game state.
+- [ADR-0012](../docs/decisions/ADR-0012-try-an-experimental-v0-in-real-games-first.md): an experimental v0 tries SD-JWT credentials with ES256 in real games. P-0013-Q1 stays open until it has taught us enough.
 
 ## References
 

@@ -77,6 +77,10 @@ Linking ties a player's portable identity to an account that already holds their
 - **P-0004-Q3:** What constraints do console platforms place on linking flows?
 - **P-0004-Q4:** How should multiple characters per player work ([OQ-7](../docs/open-questions.md#scope))?
 
+## Decisions so far
+
+- [ADR-0013](../docs/decisions/ADR-0013-let-a-carryfile-app-hold-the-players-file.md): for installed games, linking happens on the player's device: the game shows a code, and the player approves in their Carryfile app.
+
 ## Champion brief
 
 - **First deliverable:** A threat model for the linking flow, then the two candidate flows prototyped in a web demo.

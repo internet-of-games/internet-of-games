@@ -27,7 +27,7 @@ When protections conflict, the higher priority wins.
 ### T2. Account takeover and impersonation
 
 - **What:** someone steals a player's keys or tricks a recovery flow, then acts as that player everywhere at once. That's a far bigger prize than a single game account.
-- **Examples:** phishing through a fake handoff link ([P-0017](../problems/P-0017-world-handoff.md)); social engineering against a recovery provider; malware that steals device keys.
+- **Examples:** phishing through a fake handoff link ([P-0017](../problems/P-0017-world-handoff.md)); social engineering against a recovery provider; malware that steals device keys; a program on the player's computer that pretends to be a game or a Carryfile app ([P-0025](../problems/P-0025-developer-adoption-cost.md), question P-0025-Q6).
 - **Mitigations:** key rotation and recovery with a time-limited undo ([P-0005](../problems/P-0005-key-recovery.md)); short-lived, single-use handoff tickets; passkeys; per-game identifiers that limit the damage.
 - **Residual risk:** recovery is always a trade-off between getting locked out and being taken over.
 

@@ -45,7 +45,7 @@ Interoperability only pays off once many games support it, and every one of them
 
 1. **Native libraries per engine.** Most idiomatic, but the most work to maintain.
 2. **A shared core compiled to WebAssembly**, wrapped for each engine. One implementation of the hard parts, at the cost of build complexity.
-3. **A small native "Carryfile app"** that games talk to locally. Simple for games, but it adds an extra install for players.
+3. **A small native "Carryfile app"** that games talk to locally. Simple for games, but it adds an extra install for players. [ADR-0013](../docs/decisions/ADR-0013-let-a-carryfile-app-hold-the-players-file.md) chooses this for holding the player's file and keys, and the experimental [v0](../v0/README.md) combines it with a small native library for each engine (direction 1).
 
 ## Open questions
 
@@ -53,6 +53,13 @@ Interoperability only pays off once many games support it, and every one of them
 - **P-0025-Q2:** Is a shared WebAssembly core practical for Godot, Unity and Unreal?
 - **P-0025-Q3:** How do we keep cryptographic dependencies small and auditable?
 - **P-0025-Q4:** What constraints do mobile platforms add?
+- **P-0025-Q5:** How does a game reach the player's Carryfile app where a local connection isn't possible, such as on consoles, phones and the web?
+- **P-0025-Q6:** How can a game and a Carryfile app be sure of each other when other programs run on the same computer?
+
+## Decisions so far
+
+- [ADR-0012](../docs/decisions/ADR-0012-try-an-experimental-v0-in-real-games-first.md): an experimental v0, with one library file for each of two engines, is tried in real games before the specification.
+- [ADR-0013](../docs/decisions/ADR-0013-let-a-carryfile-app-hold-the-players-file.md): a Carryfile app on the player's device holds the file and keys, and installed games talk to it locally.
 
 ## Champion brief
 

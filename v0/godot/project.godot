@@ -1,0 +1,5 @@
+; A minimal project, only for running the tests: godot --headless --path v0/godot --script test_vectors.gd
+config_version=5
+
+[application]
+config/name="Carryfile v0 tests"

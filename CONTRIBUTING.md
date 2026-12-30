@@ -1,6 +1,6 @@
 # Contributing to the Internet of Games
 
-Thanks for being here. This project is at **Phase 0**: we're defining the problem before we write specs or code. Right now, the most valuable contributions are **evidence, critique and careful thinking**.
+Thanks for being here. This project is at **Phase 0**: we're defining the problem before we write a specification, and trying a small [experiment, v0](v0/README.md), in real games to learn from. Right now, the most valuable contributions are **evidence, critique and careful thinking**.
 
 ## Ways to contribute
 

@@ -26,3 +26,5 @@ An architecture decision record (ADR) captures one decision: its context, the op
 | [ADR-0009](ADR-0009-say-which-license-covers-each-kind-of-file.md) | Say which license covers each kind of file | Accepted | 2026-11-26 |
 | [ADR-0010](ADR-0010-call-the-player-document-a-carryfile.md) | Call the portable player document a Carryfile | Accepted | 2026-11-26 |
 | [ADR-0011](ADR-0011-let-players-always-see-their-whole-carryfile.md) | Let players see their whole Carryfile at any time, outside any game | Accepted | 2026-12-04 |
+| [ADR-0012](ADR-0012-try-an-experimental-v0-in-real-games-first.md) | Try an experimental v0 in real games before writing the specification | Accepted | 2026-12-30 |
+| [ADR-0013](ADR-0013-let-a-carryfile-app-hold-the-players-file.md) | Let a Carryfile app on the player's device hold their file and talk to games | Accepted | 2026-12-30 |

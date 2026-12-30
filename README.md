@@ -73,7 +73,9 @@ The destination is big, so the first step is small on purpose. A small proof tha
 
 ![A winding road with six stops. Phase 0, define the problem, is marked You are here. Then Phase 1, same character in two games; Phase 2, travel, rewards and a third team; Phase 3, network effects and neutral governance; Phase 4, the baseline for every game; Phase 5, the full universe.](docs/images/roadmap.svg)
 
-There's **no spec and no code yet, on purpose.** Right now this repository holds the **problem docs**: what the problem is, why it's still unsolved in late 2026, what already exists, and a numbered list of sub-problems anyone can pick up. Specifications and reference code will live here too as the phases progress.
+There's **no spec yet, on purpose.** Most of this repository is **problem docs**: what the problem is, why it's still unsolved in late 2026, what already exists, and a numbered list of sub-problems anyone can pick up.
+
+There's also a small **[working experiment, v0](v0/README.md)**: something you earn in one game means something in another, on a different engine, with no server. Making a game? **[Try it in yours](v0/guide.md)** and tell us what was hard.
 
 > 📖 **Go deeper:** [Roadmap](ROADMAP.md) · [Problems to solve](problems/README.md) · [Decisions so far](docs/decisions/README.md)
 
