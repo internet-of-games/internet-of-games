@@ -26,7 +26,7 @@ The destination is a **universal standard that every game builds on** ([the miss
 4. let Game A **issue a signed claim** ("cleared the final boss"), and let Game B **verify it offline** and **honor it** as a local title or cosmetic
 5. keep working if every server this project runs goes away
 
-**Started early:** an [experimental v0](v0/README.md) with libraries for JavaScript and Godot, so real games can test these ideas before the specification is written ([ADR-0012](docs/decisions/ADR-0012-try-an-experimental-v0-in-real-games-first.md)). The first to try it is Ballpark Empire, a baseball management game by this project's founder that isn't released yet.
+**Started early:** an [experimental v0](v0/README.md) with libraries for JavaScript and Godot, so real games can test these ideas before the specification is written ([ADR-0012](docs/decisions/ADR-0012-try-an-experimental-v0-in-real-games-first.md)). Players keep their file in a first [Carryfile app](app/README.md). The first game to try it is Ballpark Empire, a baseball management game by this project's founder that isn't released yet.
 
 **Deliverables:** Carryfile schema v0, achievement credential profile v0, avatar baseline profile v0, a validator CLI, test vectors (sample Carryfiles, avatars and credentials, including deliberately broken ones), two demo games and a written threat model.
 

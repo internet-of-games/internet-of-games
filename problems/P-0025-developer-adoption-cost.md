@@ -7,7 +7,7 @@ status: open
 difficulty: medium
 champion: unassigned
 related: [P-0002, P-0026, P-0030]
-last_reviewed: 2026-11-24
+last_reviewed: 2026-12-31
 ---
 
 # P-0025: Developer adoption cost
@@ -55,11 +55,13 @@ Interoperability only pays off once many games support it, and every one of them
 - **P-0025-Q4:** What constraints do mobile platforms add?
 - **P-0025-Q5:** How does a game reach the player's Carryfile app where a local connection isn't possible, such as on consoles, phones and the web?
 - **P-0025-Q6:** How can a game and a Carryfile app be sure of each other when other programs run on the same computer?
+- **P-0025-Q7:** Each game sees its own signed copy of a claim, so copies can run out. How does the player's app ask the game that made it for more, without extra work for the developer?
 
 ## Decisions so far
 
 - [ADR-0012](../docs/decisions/ADR-0012-try-an-experimental-v0-in-real-games-first.md): an experimental v0, with one library file for each of two engines, is tried in real games before the specification.
 - [ADR-0013](../docs/decisions/ADR-0013-let-a-carryfile-app-hold-the-players-file.md): a Carryfile app on the player's device holds the file and keys, and installed games talk to it locally.
+- [ADR-0014](../docs/decisions/ADR-0014-build-the-first-carryfile-app-with-electron.md): the first Carryfile app is built with Electron and plain JavaScript.
 
 ## Champion brief
 

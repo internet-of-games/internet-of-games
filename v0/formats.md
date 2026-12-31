@@ -155,7 +155,9 @@ The app listens on this computer only: `127.0.0.1`, on the first free port of 47
 | Hand them over | `PUT /give/<id>` with the signed copies | How many the app kept |
 | Unlink | `DELETE /pair` | Done. The player keeps their claims |
 
-- **Waiting:** `GET /pair/<id>`, `/ask/<id>` or `/give/<id>` answers `waiting`, `yes` or `no`. The player decides in the app, never in the game.
+- **Waiting:** `GET /pair/<id>`, `/ask/<id>` or `/give/<id>` answers `waiting`, `yes` or `no`. The player decides in the app, never in the game. If your game stops asking for a minute, the app drops the question.
+- **One question of each kind at a time.** A newer one replaces the one before it, which becomes a `no`. An app may also answer `no` by itself, for example after the player has said "Not now" several times.
+- **Mistakes in a request** get an error that says what's wrong, such as a claim without a name.
 - **The code** appears in the game and in the app, so the player can see which game is asking.
 - **The token** goes in an `authorization: Bearer` header. It belongs to one computer, so keep it out of cloud saves.
 - **Web pages are turned away.** Any request with an `Origin` or `Sec-Fetch-Site` header is refused, and so is any request whose `Host` isn't this computer. Browsers now ask the player's permission before a website may reach local apps ([Chrome](https://developer.chrome.com/blog/local-network-access)), and v0 doesn't use that path.

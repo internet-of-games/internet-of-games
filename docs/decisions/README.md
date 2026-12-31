@@ -28,3 +28,4 @@ An architecture decision record (ADR) captures one decision: its context, the op
 | [ADR-0011](ADR-0011-let-players-always-see-their-whole-carryfile.md) | Let players see their whole Carryfile at any time, outside any game | Accepted | 2026-12-04 |
 | [ADR-0012](ADR-0012-try-an-experimental-v0-in-real-games-first.md) | Try an experimental v0 in real games before writing the specification | Accepted | 2026-12-30 |
 | [ADR-0013](ADR-0013-let-a-carryfile-app-hold-the-players-file.md) | Let a Carryfile app on the player's device hold their file and talk to games | Accepted | 2026-12-30 |
+| [ADR-0014](ADR-0014-build-the-first-carryfile-app-with-electron.md) | Build the first Carryfile app with Electron and plain JavaScript | Accepted | 2026-12-31 |
