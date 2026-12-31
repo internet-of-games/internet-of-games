@@ -75,7 +75,7 @@ The destination is big, so the first step is small on purpose. A small proof tha
 
 There's **no spec yet, on purpose.** Most of this repository is **problem docs**: what the problem is, why it's still unsolved in late 2026, what already exists, and a numbered list of sub-problems anyone can pick up.
 
-There's also a small **[working experiment, v0](v0/README.md)**: something you earn in one game means something in another, on a different engine, with no server. Making a game? **[Try it in yours](v0/guide.md)** and tell us what was hard.
+There's also a small **[working experiment, v0](v0/README.md)**: something you earn in one game means something in another, on a different engine, with no server. Players keep it all in a first **[Carryfile app](app/README.md)**. Making a game? **[Try it in yours](v0/guide.md)** and tell us what was hard.
 
 > 📖 **Go deeper:** [Roadmap](ROADMAP.md) · [Problems to solve](problems/README.md) · [Decisions so far](docs/decisions/README.md)
 

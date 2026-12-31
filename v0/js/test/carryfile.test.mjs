@@ -5,7 +5,8 @@ import { readFileSync } from 'node:fs'
 import { test } from 'node:test'
 import * as c from '../carryfile.mjs'
 import * as link from '../link.mjs'
-import { startApp, wholeYou } from '../dev-app.mjs'
+// CARRYFILE_APP runs the same tests against another app, such as the real one (app/test/as-dev-app.mjs).
+const { startApp, wholeYou } = await import(process.env.CARRYFILE_APP ?? '../dev-app.mjs')
 
 const vectors = (n) => JSON.parse(readFileSync(new URL(`../../vectors/${n}.json`, import.meta.url), 'utf8'))
 const outcome = async (p) => { try { return { ok: await p } } catch (e) { if (!(e instanceof c.Refused)) throw e; return { reason: e.reason } } }

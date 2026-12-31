@@ -18,7 +18,10 @@ async function call(base, method, path, { body, token, ms = 2000 } = {}) {
     redirect: 'error',
     signal: AbortSignal.timeout(ms),
   })
-  if (!res.ok) throw Object.assign(new Error(`Carryfile app answered ${res.status}`), { status: res.status })
+  if (!res.ok) {
+    const why = await res.json().then((r) => `: ${r.error}`, () => '')
+    throw Object.assign(new Error(`Carryfile app answered ${res.status}${why}`), { status: res.status })
+  }
   return res.json()
 }
 

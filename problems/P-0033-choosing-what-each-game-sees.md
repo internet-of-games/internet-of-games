@@ -7,7 +7,7 @@ status: open
 difficulty: high
 champion: unassigned
 related: [P-0003, P-0006, P-0007, P-0013, P-0024, P-0028, P-0031, P-0032, P-0034]
-last_reviewed: 2026-12-04
+last_reviewed: 2026-12-31
 ---
 
 # P-0033: Choosing what each game sees, and seeing all of it yourself
@@ -123,6 +123,7 @@ Threat IDs refer to the [threat model](../docs/threat-model.md).
 - **P-0033-Q6:** Who else may open a player's whole-you view, such as a guardian, and how?
 - **P-0033-Q7:** How do we stop games from steering players toward sharing everything?
 - **P-0033-Q8:** Should every game separate "what the game sees" from "what other players see"? (See P-0032-Q7.)
+- **P-0033-Q9:** May a player show part of their look, for example only their two colors to a game with no people in it?
 
 ## Champion brief
 
@@ -141,6 +142,7 @@ Threat IDs refer to the [threat model](../docs/threat-model.md).
 
 - [ADR-0011](../docs/decisions/ADR-0011-let-players-always-see-their-whole-carryfile.md): players can always see their whole Carryfile, and what each game was shown, outside any game.
 - [ADR-0013](../docs/decisions/ADR-0013-let-a-carryfile-app-hold-the-players-file.md): a Carryfile app on the player's device holds the file, asks for each game's permission and shows the whole-you view.
+- [ADR-0014](../docs/decisions/ADR-0014-build-the-first-carryfile-app-with-electron.md): the first app, built with Electron, tries option A with option B behind it: it asks each time, until the player sets a choice for that game.
 
 ## References
 

@@ -35,6 +35,8 @@ Write these on the wall before you start. They matter more than the code.
 node v0/js/dev-app.mjs --file practice.json
 ```
 
+Then try it with the [real app](../app/README.md), to see your questions the way a player does.
+
 ## Step 1: greet the player
 
 ```js
