@@ -114,15 +114,15 @@ A game without people in it uses `name`, `colors` and `portrait`. This word list
       "id": "caretaker-welcome",
       "when": { "tag": "caretaker" },
       "then": [
-        { "kind": "title", "item": "keeper-of-the-tunnels" },
-        { "kind": "narrative", "item": "nurse-greets-caretaker" }
+        { "kind": "title", "item": "keeper-of-the-reef" },
+        { "kind": "narrative", "item": "octopus-greets-caretaker" }
       ]
     },
     {
       "id": "caretaker-head-start",
       "when": { "category": "mastered-a-role", "tag": "caretaker", "min_mark": 2 },
       "then": [
-        { "kind": "boost", "item": "cleaning-speed", "per_mark": 0.01, "cap": 0.05, "earn_here": "Clean 20 tunnels" }
+        { "kind": "boost", "item": "cleaning-speed", "per_mark": 0.01, "cap": 0.05, "earn_here": "Tidy 20 tide pools" }
       ]
     }
   ]

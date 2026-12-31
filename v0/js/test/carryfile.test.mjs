@@ -59,9 +59,9 @@ test('portraits: only small PNGs get in', () => {
 const rules = {
   version: 0, single_player: true,
   rules: [
-    { id: 'caretaker-title', when: { tag: 'caretaker' }, then: [{ kind: 'title', item: 'keeper-of-tunnels' }, { kind: 'narrative', item: 'nurse-ant-greets' }] },
-    { id: 'caretaker-head-start', when: { tag: 'caretaker', category: 'mastered-a-role' }, then: [{ kind: 'boost', item: 'cleaning-speed', per_mark: 0.01, cap: 0.08, earn_here: 'Clean 20 tunnels' }] },
-    { id: 'leader-head-start', when: { tag: 'leader' }, then: [{ kind: 'boost', item: 'cleaning-speed', per_mark: 0.005, cap: 0.05, earn_here: 'Clean 20 tunnels' }] },
+    { id: 'caretaker-title', when: { tag: 'caretaker' }, then: [{ kind: 'title', item: 'keeper-of-the-reef' }, { kind: 'narrative', item: 'octopus-greets' }] },
+    { id: 'caretaker-head-start', when: { tag: 'caretaker', category: 'mastered-a-role' }, then: [{ kind: 'boost', item: 'cleaning-speed', per_mark: 0.01, cap: 0.08, earn_here: 'Tidy 20 tide pools' }] },
+    { id: 'leader-head-start', when: { tag: 'leader' }, then: [{ kind: 'boost', item: 'cleaning-speed', per_mark: 0.005, cap: 0.05, earn_here: 'Tidy 20 tide pools' }] },
   ],
 }
 
@@ -95,33 +95,33 @@ test('two games and the player’s app, end to end', async (t) => {
 
   const key = await c.newKey()
   const ballpark = { carryfile_game: 0, id: 'https://ballpark.example/game', name: 'Example Ballpark', keys: [{ kid: 'k1', jwk: c.publicOf(key), trust: 'device-signed', from: '2026-01-01' }] }
-  const ants = { carryfile_game: 0, id: 'https://ants.example/game', name: 'Example Ants', keys: [] }
+  const reef = { carryfile_game: 0, id: 'https://reef.example/game', name: 'Example Reef', keys: [] }
 
   const a = await link.pair(app.base, ballpark, link.pairingCode())
   const claims = [{ id: 'head-of-facilities', category: 'mastered-a-role', tags: ['caretaker'], name: { en: 'Head of facilities' }, mark: c.markFor(20) }]
   const make = (claim, holder) => c.makeClaim({ game: ballpark.id, kid: 'k1', key, holder, claim })
   assert.equal(await link.give(app.base, a.token, claims, make), 1)
 
-  const b = await link.pair(app.base, ants, link.pairingCode())
+  const b = await link.pair(app.base, reef, link.pairingCode())
   assert.notEqual(a.player.id ?? a.player, b.player.id ?? b.player, 'each game knows the player by a different id')
-  const askAnts = async () => {
+  const askReef = async () => {
     const nonce = c.newNonce()
     const card = await link.ask(app.base, b.token, { nonce, want: ['name', 'claims'], why: 'To greet you' })
-    return card && c.checkCard(card, { trusted: [ballpark], aud: ants.id, nonce })
+    return card && c.checkCard(card, { trusted: [ballpark], aud: reef.id, nonce })
   }
-  const card = await askAnts()
+  const card = await askReef()
   assert.equal(card.name, 'Practice Player')
-  assert.deepEqual(c.applyRules(rules, card.claims).map((e) => [e.kind, e.item, e.amount]), [['title', 'keeper-of-tunnels', undefined], ['narrative', 'nurse-ant-greets', undefined], ['boost', 'cleaning-speed', 0.05]])
-  assert.match(wholeYou(app.state), /Head of facilities \(Example Ballpark, mark 5\)[\s\S]*Example Ants: name, claims/)
+  assert.deepEqual(c.applyRules(rules, card.claims).map((e) => [e.kind, e.item, e.amount]), [['title', 'keeper-of-the-reef', undefined], ['narrative', 'octopus-greets', undefined], ['boost', 'cleaning-speed', 0.05]])
+  assert.match(wholeYou(app.state), /Head of facilities \(Example Ballpark, mark 5\)[\s\S]*Example Reef: name, claims/)
 
   const copies = app.state.claims[0].copies.map((x) => x.token.split('~')[0])
   assert.equal(new Set(copies.map((x) => x.split('.')[2])).size, 4, 'every copy is different')
 
   answers.next = false
-  assert.equal(await askAnts(), null, 'no means no, and it is not an error')
+  assert.equal(await askReef(), null, 'no means no, and it is not an error')
   answers.next = true
   await link.unlink(app.base, b.token)
-  await assert.rejects(askAnts(), { status: 401 })
+  await assert.rejects(askReef(), { status: 401 })
   assert.equal(app.state.claims.length, 1, 'unlinking a game never takes away what the player carries')
   assert.match(asked[0], /code \d{3}-\d{3}/)
 })

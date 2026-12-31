@@ -9,7 +9,7 @@ import { writeFileSync } from 'node:fs'
 import { makeCard, makeClaim, newKey, playerId, publicOf, showClaim, toB64u } from './carryfile.mjs'
 
 const now = 1_798_761_600 // 1 January 2027, noon is not needed: any fixed second will do
-const aud = 'https://ants.example/game'
+const aud = 'https://reef.example/game'
 const nonce = 'bm9uY2UtZm9yLXRlc3Rz'
 const to = { aud, nonce, now }
 const [gameKey, oldKey, stolenKey, strangerKey, holder, thief, player] = await Promise.all(Array.from({ length: 7 }, newKey))

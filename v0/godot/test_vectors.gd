@@ -38,7 +38,7 @@ func _init() -> void:
 	_same(cards[3].name, "Ro bin the Great and Terrible, R", "a hostile name is cleaned")
 	_same(cards[4].name.length(), 7, "a Persian name keeps its joiner")
 	_same([Lib.mark_for(0), Lib.mark_for(1), Lib.mark_for(3), Lib.mark_for(1000)], [0, 1, 2, 10], "marks")
-	var rules := {"version": 0, "single_player": true, "rules": [{"id": "a", "when": {"tag": "caretaker"}, "then": [{"kind": "title", "item": "keeper"}, {"kind": "boost", "item": "cleaning", "per_mark": 0.01, "cap": 0.08, "earn_here": "Clean 20 tunnels"}]}]}
+	var rules := {"version": 0, "single_player": true, "rules": [{"id": "a", "when": {"tag": "caretaker"}, "then": [{"kind": "title", "item": "keeper"}, {"kind": "boost", "item": "cleaning", "per_mark": 0.01, "cap": 0.08, "earn_here": "Tidy 20 tide pools"}]}]}
 	_same(Lib.apply_rules(rules, cards[0].claims).map(func(e): return e.get("amount", e.item)), ["keeper", 0.05], "rules")
 	_same(Lib.apply_rules(rules, []), [], "a first-time player")
 	var i := _file("issue")
