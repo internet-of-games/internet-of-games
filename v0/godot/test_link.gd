@@ -21,11 +21,11 @@ func _run() -> void:
 	var a = await link.pair(trusted[0], Link.pairing_code())
 	var make := func(claim, holder): return Lib.make_claim(issue.game, issue.kid, issue.key, holder, claim, int(Time.get_unix_time_from_system()))
 	var kept = await link.give(a.token, [issue.claim], make)
-	var ants := {"carryfile_game": 0, "id": "https://ants.example/game", "name": "Example Ants"}
-	var b = await link.pair(ants, Link.pairing_code())
+	var reef := {"carryfile_game": 0, "id": "https://reef.example/game", "name": "Example Reef"}
+	var b = await link.pair(reef, Link.pairing_code())
 	var nonce := Lib.new_nonce()
 	var card := Lib.check_card(await link.ask(b.token, nonce, ["name", "claims"], "To greet you"),
-		{"trusted": trusted, "aud": ants.id, "nonce": nonce, "now": int(Time.get_unix_time_from_system())})
+		{"trusted": trusted, "aud": reef.id, "nonce": nonce, "now": int(Time.get_unix_time_from_system())})
 	var gone: bool = await link.unlink(b.token)
 	var after = await link.ask(b.token, nonce, ["name"], "Still there?")
 	var good: bool = not none and found and kept == 1 and a.player != b.player and card.ok and card.name == "Practice Player" \
