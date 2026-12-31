@@ -11,13 +11,13 @@ You'll need a game that's installed on a computer, and somewhere to keep a few s
 | 1. Greet | The game knows their name and colors | A "Link my Carryfile" button |
 | 2. Honor | A title, a look or a line for what they did elsewhere | A rules file |
 | 3. Issue | What they do in your game counts elsewhere | A list of 5 to 15 claims |
-| 4. Look | A character that looks like them, in your style | A map from the look words to your art |
+| 4. Look | Your character creator, already filled in with their look | A map from the look words to your art |
 
 ## Three promises to keep
 
 Write these on the wall before you start. They matter more than the code.
 
-1. **Your game is whole without it.** No app, no link, or an empty card: nothing is missing, nothing nags. Offer it once in the settings, not at startup.
+1. **Your game is whole without it.** No app, no link, or an empty card: nothing is missing, nothing nags. Offer it in the settings, and on the character page if you have one, but never at startup.
 2. **First-time players lose nothing.** Anything another game's history can bring must also be something they can earn in yours.
 3. **The player decides, every time.** You ask, they answer in their own app, and "no" is a normal answer that you don't ask about again.
 
@@ -107,7 +107,14 @@ What makes a good effect:
 
 ## Step 4: draw them your way
 
-Map the [look words](formats.md#look) to your art, then show the result and ask "Is this you?" with your own character editor one click away. The player's edits win, always.
+**Open your character creator with their look already filled in.** Players describe themselves once, then start every new game from there instead of from a stranger's face. Map the [look words](formats.md#look) to your own art, and leave your own default wherever the look says nothing.
+
+- **It's a starting point.** Every control works as usual, and the player's changes win. Add a "Start from scratch" button for anyone who wants to be somebody else.
+- **New characters only.** A look never changes a character who already exists, unless the player asks for it.
+- **Say what you can't draw.** "We can't show your wheelchair yet" is better than leaving it out in silence.
+- **Not linked yet?** Put a "Use my Carryfile look" button on that page. It links, asks for `look`, and fills the page in.
+
+No character creator? Show the result once and ask "Is this you?", with a way to change it.
 
 If your game has no people in it, use `colors` on something that belongs to the player: a flag, a marking, a trail.
 
@@ -119,6 +126,7 @@ If your game has no people in it, use `colors` on something that belongs to the 
 - [ ] An empty card works, and gets as warm a welcome as a full one
 - [ ] Every case in `vectors/` gives the expected answer in your engine
 - [ ] A card from an hour ago, or made for another game, is refused quietly
+- [ ] A new character starts from the look, every control still works, and existing characters stay as they were
 - [ ] Nobody loses anything when they turn boosts off
 - [ ] Your privacy policy says what you ask for, and that it stays on the player's computer
 - [ ] Your private key isn't in the repository, and the test key doesn't work in a release
